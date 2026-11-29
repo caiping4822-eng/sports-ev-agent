@@ -1,126 +1,10 @@
 {
-  "updated_at": "2026-11-29 03:18",
+  "updated_at": "2026-11-29 16:12",
   "events": [
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.520410+08:00",
-      "source_match_id": "2043110",
-      "analysis_match_id": "4555694",
-      "code": "周日001",
-      "league": "日职乙",
-      "deadline": "2026-11-29 12:40",
-      "kickoff": "2026-11-29 13:00",
-      "home": "湘南海洋",
-      "away": "富山胜利",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 2.44,
-          "draw": 3.3,
-          "away_win": 2.35
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "+1",
-          "home_win": 1.41,
-          "draw": 4.15,
-          "away_win": 5.3
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.520636+08:00",
-      "source_match_id": "2043111",
-      "analysis_match_id": "4662803",
-      "code": "周日002",
-      "league": "韩K联",
-      "deadline": "2026-11-29 12:40",
-      "kickoff": "2026-11-29 13:00",
-      "home": "蔚山现代",
-      "away": "全北现代",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 1.95,
-          "draw": 3.42,
-          "away_win": 3.0
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "-1",
-          "home_win": 3.88,
-          "draw": 3.75,
-          "away_win": 1.63
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.520749+08:00",
-      "source_match_id": "2043112",
-      "analysis_match_id": "4555274",
-      "code": "周日003",
-      "league": "日职联",
-      "deadline": "2026-11-29 14:40",
-      "kickoff": "2026-11-29 15:00",
-      "home": "町田泽维",
-      "away": "东京绿茵",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 1.4,
-          "draw": 3.7,
-          "away_win": 6.5
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "-1",
-          "home_win": 2.58,
-          "draw": 2.95,
-          "away_win": 2.42
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.520854+08:00",
-      "source_match_id": "2043113",
-      "analysis_match_id": "4662804",
-      "code": "周日004",
-      "league": "韩K联",
-      "deadline": "2026-11-29 15:10",
-      "kickoff": "2026-11-29 15:30",
-      "home": "仁川联队",
-      "away": "江原FC",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 2.24,
-          "draw": 2.82,
-          "away_win": 2.96
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "-1",
-          "home_win": 5.2,
-          "draw": 3.75,
-          "away_win": 1.47
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.520957+08:00",
+      "captured_at": "2026-11-29T16:12:36.071899+08:00",
       "source_match_id": "2043114",
       "analysis_match_id": "4552265",
       "code": "周日005",
@@ -133,23 +17,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 2.52,
-          "draw": 3.45,
-          "away_win": 2.21
+          "home_win": 2.65,
+          "draw": 3.47,
+          "away_win": 2.11
         },
         {
           "market": "handicap_1x2",
           "line": "+1",
-          "home_win": 1.48,
-          "draw": 4.3,
-          "away_win": 4.35
+          "home_win": 1.53,
+          "draw": 4.15,
+          "away_win": 4.1
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.521084+08:00",
+      "captured_at": "2026-11-29T16:12:36.072067+08:00",
       "source_match_id": "2043115",
       "analysis_match_id": "4549181",
       "code": "周日006",
@@ -162,23 +46,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 2.9,
+          "home_win": 2.98,
           "draw": 3.4,
-          "away_win": 2.0
+          "away_win": 1.96
         },
         {
           "market": "handicap_1x2",
           "line": "+1",
-          "home_win": 1.58,
-          "draw": 3.8,
-          "away_win": 4.12
+          "home_win": 1.61,
+          "draw": 3.72,
+          "away_win": 4.0
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.521189+08:00",
+      "captured_at": "2026-11-29T16:12:36.072154+08:00",
       "source_match_id": "2043116",
       "analysis_match_id": "4558536",
       "code": "周日007",
@@ -191,23 +75,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 3.97,
-          "draw": 3.55,
-          "away_win": 1.65
+          "home_win": 4.4,
+          "draw": 3.8,
+          "away_win": 1.54
         },
         {
           "market": "handicap_1x2",
           "line": "+1",
-          "home_win": 1.92,
-          "draw": 3.4,
-          "away_win": 3.08
+          "home_win": 2.11,
+          "draw": 3.25,
+          "away_win": 2.8
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.521290+08:00",
+      "captured_at": "2026-11-29T16:12:36.072235+08:00",
       "source_match_id": "2043117",
       "analysis_match_id": "4565643",
       "code": "周日008",
@@ -221,14 +105,14 @@
           "market": "1X2",
           "line": "0",
           "home_win": 1.93,
-          "draw": 3.0,
-          "away_win": 3.48
+          "draw": 2.95,
+          "away_win": 3.55
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 4.15,
-          "draw": 3.48,
+          "home_win": 4.25,
+          "draw": 3.4,
           "away_win": 1.64
         }
       ]
@@ -236,7 +120,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.521389+08:00",
+      "captured_at": "2026-11-29T16:12:36.072325+08:00",
       "source_match_id": "2043118",
       "analysis_match_id": "4549174",
       "code": "周日009",
@@ -249,23 +133,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 4.15,
-          "draw": 3.9,
-          "away_win": 1.56
+          "home_win": 4.55,
+          "draw": 4.17,
+          "away_win": 1.47
         },
         {
           "market": "handicap_1x2",
           "line": "+1",
-          "home_win": 2.08,
-          "draw": 3.55,
-          "away_win": 2.65
+          "home_win": 2.2,
+          "draw": 3.51,
+          "away_win": 2.5
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.521488+08:00",
+      "captured_at": "2026-11-29T16:12:36.072403+08:00",
       "source_match_id": "2043119",
       "analysis_match_id": "4467233",
       "code": "周日010",
@@ -278,23 +162,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 1.93,
+          "home_win": 1.95,
           "draw": 3.55,
-          "away_win": 2.95
+          "away_win": 2.9
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 3.8,
-          "draw": 3.8,
-          "away_win": 1.63
+          "home_win": 3.9,
+          "draw": 3.82,
+          "away_win": 1.61
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.521587+08:00",
+      "captured_at": "2026-11-29T16:12:36.072480+08:00",
       "source_match_id": "2043120",
       "analysis_match_id": "4558824",
       "code": "周日011",
@@ -307,23 +191,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 2.34,
-          "draw": 3.2,
-          "away_win": 2.5
+          "home_win": 2.77,
+          "draw": 3.39,
+          "away_win": 2.07
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 5.0,
-          "draw": 4.25,
-          "away_win": 1.42
+          "home_win": 6.2,
+          "draw": 4.8,
+          "away_win": 1.3
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.521686+08:00",
+      "captured_at": "2026-11-29T16:12:36.072557+08:00",
       "source_match_id": "2043121",
       "analysis_match_id": "4558549",
       "code": "周日012",
@@ -336,23 +220,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 3.5,
-          "draw": 3.16,
-          "away_win": 1.86
+          "home_win": 3.95,
+          "draw": 3.4,
+          "away_win": 1.69
         },
         {
           "market": "handicap_1x2",
           "line": "+1",
-          "home_win": 1.71,
-          "draw": 3.6,
-          "away_win": 3.62
+          "home_win": 1.87,
+          "draw": 3.37,
+          "away_win": 3.25
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.521785+08:00",
+      "captured_at": "2026-11-29T16:12:36.072632+08:00",
       "source_match_id": "2043122",
       "analysis_match_id": "4558532",
       "code": "周日013",
@@ -365,23 +249,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 1.67,
-          "draw": 3.45,
-          "away_win": 4.0
+          "home_win": 1.69,
+          "draw": 3.47,
+          "away_win": 3.85
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 3.1,
+          "home_win": 3.25,
           "draw": 3.45,
-          "away_win": 1.9
+          "away_win": 1.85
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.521885+08:00",
+      "captured_at": "2026-11-29T16:12:36.072708+08:00",
       "source_match_id": "2043123",
       "analysis_match_id": "4566427",
       "code": "周日014",
@@ -410,7 +294,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.521974+08:00",
+      "captured_at": "2026-11-29T16:12:36.072776+08:00",
       "source_match_id": "2043124",
       "analysis_match_id": "4565629",
       "code": "周日015",
@@ -423,16 +307,16 @@
         {
           "market": "handicap_1x2",
           "line": "+2",
-          "home_win": 2.15,
-          "draw": 4.35,
-          "away_win": 2.25
+          "home_win": 2.45,
+          "draw": 4.32,
+          "away_win": 2.0
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.522101+08:00",
+      "captured_at": "2026-11-29T16:12:36.072852+08:00",
       "source_match_id": "2043125",
       "analysis_match_id": "4550949",
       "code": "周日016",
@@ -445,23 +329,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 2.26,
-          "draw": 3.3,
-          "away_win": 2.54
+          "home_win": 2.05,
+          "draw": 3.35,
+          "away_win": 2.83
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 4.7,
-          "draw": 4.15,
-          "away_win": 1.46
+          "home_win": 4.2,
+          "draw": 3.9,
+          "away_win": 1.55
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.522201+08:00",
+      "captured_at": "2026-11-29T16:12:36.072929+08:00",
       "source_match_id": "2043126",
       "analysis_match_id": "4558528",
       "code": "周日017",
@@ -474,23 +358,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 1.9,
-          "draw": 3.35,
-          "away_win": 3.18
+          "home_win": 1.77,
+          "draw": 3.5,
+          "away_win": 3.47
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 3.9,
-          "draw": 3.62,
-          "away_win": 1.65
+          "home_win": 3.42,
+          "draw": 3.5,
+          "away_win": 1.78
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.522300+08:00",
+      "captured_at": "2026-11-29T16:12:36.073005+08:00",
       "source_match_id": "2043127",
       "analysis_match_id": "4566424",
       "code": "周日018",
@@ -503,23 +387,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 1.53,
-          "draw": 4.35,
-          "away_win": 3.9
+          "home_win": 1.51,
+          "draw": 4.4,
+          "away_win": 4.0
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
           "home_win": 2.5,
-          "draw": 3.8,
-          "away_win": 2.1
+          "draw": 3.73,
+          "away_win": 2.12
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.522398+08:00",
+      "captured_at": "2026-11-29T16:12:36.073081+08:00",
       "source_match_id": "2043128",
       "analysis_match_id": "4566420",
       "code": "周日019",
@@ -532,23 +416,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 1.87,
-          "draw": 3.76,
-          "away_win": 2.95
+          "home_win": 1.85,
+          "draw": 3.67,
+          "away_win": 3.06
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 3.55,
-          "draw": 3.86,
-          "away_win": 1.67
+          "home_win": 3.65,
+          "draw": 3.65,
+          "away_win": 1.69
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.522495+08:00",
+      "captured_at": "2026-11-29T16:12:36.073159+08:00",
       "source_match_id": "2043129",
       "analysis_match_id": "4549238",
       "code": "周日020",
@@ -561,23 +445,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 1.88,
+          "home_win": 1.8,
           "draw": 3.35,
-          "away_win": 3.25
+          "away_win": 3.5
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 3.8,
-          "draw": 3.65,
-          "away_win": 1.66
+          "home_win": 3.55,
+          "draw": 3.57,
+          "away_win": 1.73
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.522593+08:00",
+      "captured_at": "2026-11-29T16:12:36.073237+08:00",
       "source_match_id": "2043130",
       "analysis_match_id": "4550946",
       "code": "周日021",
@@ -590,23 +474,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 2.1,
+          "home_win": 2.06,
           "draw": 3.1,
-          "away_win": 2.95
+          "away_win": 3.02
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
           "home_win": 4.5,
-          "draw": 3.75,
-          "away_win": 1.54
+          "draw": 3.67,
+          "away_win": 1.55
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.522691+08:00",
+      "captured_at": "2026-11-29T16:12:36.073321+08:00",
       "source_match_id": "2043131",
       "analysis_match_id": "4578253",
       "code": "周日022",
@@ -619,15 +503,15 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 1.75,
-          "draw": 3.4,
-          "away_win": 3.65
+          "home_win": 1.76,
+          "draw": 3.3,
+          "away_win": 3.73
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 3.45,
-          "draw": 3.5,
+          "home_win": 3.53,
+          "draw": 3.4,
           "away_win": 1.78
         }
       ]
@@ -635,7 +519,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.522789+08:00",
+      "captured_at": "2026-11-29T16:12:36.073399+08:00",
       "source_match_id": "2043132",
       "analysis_match_id": "4465940",
       "code": "周日023",
@@ -648,23 +532,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 1.5,
-          "draw": 3.85,
-          "away_win": 4.7
+          "home_win": 1.48,
+          "draw": 3.73,
+          "away_win": 5.1
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 2.63,
-          "draw": 3.35,
-          "away_win": 2.17
+          "home_win": 2.6,
+          "draw": 3.22,
+          "away_win": 2.25
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.522888+08:00",
+      "captured_at": "2026-11-29T16:12:36.073476+08:00",
       "source_match_id": "2043133",
       "analysis_match_id": "4549228",
       "code": "周一001",
@@ -693,7 +577,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.522988+08:00",
+      "captured_at": "2026-11-29T16:12:36.073554+08:00",
       "source_match_id": "2043134",
       "analysis_match_id": "4467685",
       "code": "周一002",
@@ -722,7 +606,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.523105+08:00",
+      "captured_at": "2026-11-29T16:12:36.073629+08:00",
       "source_match_id": "2043135",
       "analysis_match_id": "4549173",
       "code": "周一003",
@@ -735,23 +619,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 4.92,
-          "draw": 3.65,
-          "away_win": 1.51
+          "home_win": 5.05,
+          "draw": 3.7,
+          "away_win": 1.49
         },
         {
           "market": "handicap_1x2",
           "line": "+1",
-          "home_win": 2.15,
-          "draw": 3.3,
-          "away_win": 2.7
+          "home_win": 2.17,
+          "draw": 3.27,
+          "away_win": 2.68
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.523207+08:00",
+      "captured_at": "2026-11-29T16:12:36.073713+08:00",
       "source_match_id": "2043136",
       "analysis_match_id": "4565632",
       "code": "周一004",
@@ -780,7 +664,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.523306+08:00",
+      "captured_at": "2026-11-29T16:12:36.073793+08:00",
       "source_match_id": "2043137",
       "analysis_match_id": "4578252",
       "code": "周一005",
@@ -809,7 +693,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-11-29T03:18:54.523395+08:00",
+      "captured_at": "2026-11-29T16:12:36.073862+08:00",
       "source_match_id": "2043138",
       "analysis_match_id": "4578251",
       "code": "周一006",
