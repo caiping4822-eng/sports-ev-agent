@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "pipeline_version": 9,
-  "updated_at": "2026-11-30T03:42:26.731247+08:00",
+  "updated_at": "2026-12-01T02:35:25.624280+08:00",
   "events": [
     {
       "code": "周一001",
@@ -30,7 +30,7 @@
     {
       "code": "周一002",
       "match": "利勒斯特 vs 汉坎",
-      "status": "有效来源 11 个（伤停/背景/赛程三路）",
+      "status": "有效来源 12 个（伤停/背景/赛程三路）",
       "sources": [
         {
           "title": "Lillestrom vs HamKam Prediction, Betting Tips, Lineups & Odds | 30 Nov 2026",
@@ -38,13 +38,8 @@
           "category": "伤停与阵容"
         },
         {
-          "title": "Lillestrøm vs HamKam - live score, predicted lineups and H2H stats",
-          "url": "https://www.fotmob.com/matches/hamarkameratene-vs-lillestrom/2d9vaq",
-          "category": "伤停与阵容"
-        },
-        {
-          "title": "Preview: Lillestrom vs. HamKam - prediction, team news, lineups - Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/lillestrom/preview/lillestrom-vs-hamkam-prediction-team-news-lineups_519700.html",
+          "title": "Lillestrøm - HamKam - lineups, stats, timeline, where to watch and standings in Norwegian Eliteserien - Tribuna.com",
+          "url": "https://tribuna.com/en/match/hamkam-vs-lillestroem",
           "category": "伤停与阵容"
         },
         {
@@ -58,33 +53,43 @@
           "category": "伤停与阵容"
         },
         {
-          "title": "HamKam - Lillestrøm - lineups, stats, timeline, where to watch and standings in Norwegian Eliteserien - Tribuna.com",
-          "url": "https://tribuna.com/en/match/hamkam-vs-lillestroem",
+          "title": "HamKam 2 vs Lillestrøm 2 - live score, predicted lineups and H2H stats",
+          "url": "https://www.fotmob.com/matches/lillestrom-2-vs-hamkam-2/2whyit",
+          "category": "伤停与阵容"
+        },
+        {
+          "title": "Preview: Lillestrom vs. HamKam - prediction, team news, lineups - Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/lillestrom/preview/lillestrom-vs-hamkam-prediction-team-news-lineups_519700.html",
           "category": "联赛背景与战意依据"
         },
         {
-          "title": "Start vs Lillestrøm: Norwegian Eliteserien stats & head-to-head - BBC Sport",
-          "url": "https://www.bbc.com/sport/football/live/c962y7p382gyt",
+          "title": "HamKam vs Lillestrøm H2H stats - SoccerPunter",
+          "url": "https://soccerpunter.com/h2h/HamKam-vs-Lillestroem/8661/2510",
           "category": "联赛背景与战意依据"
         },
         {
-          "title": "HamKam vs Lillestrøm : match Foot Direct 25 mai 2026 17:00",
-          "url": "https://www.foot-direct.com/live/6020436591007847565-hamkam-vs-lillestrom",
+          "title": "HamKam vs Lillestrom Prediction, Odds & Betting Tips | 25.05.2026 | Eliteserien",
+          "url": "https://www.mightytips.com/football-predictions/hamkam-vs-lillestrom-prediction-25-05-2026",
           "category": "联赛背景与战意依据"
+        },
+        {
+          "title": "HamKam vs Lillestrøm: Norwegian Eliteserien stats & head-to-head - BBC Sport",
+          "url": "https://www.bbc.com/sport/football/live/czd2qg2ge1yt",
+          "category": "联赛背景与战意依据"
+        },
+        {
+          "title": "Lillestrøm 1-1 HamKam Result & Match Stats - Eliteserien",
+          "url": "https://statz.ai/h2h/lillestrm-vs-hamkam/19051894",
+          "category": "近期状态与赛程"
+        },
+        {
+          "title": "Lillestrøm vs HamKam - live score, predicted lineups and H2H stats",
+          "url": "https://www.fotmob.com/matches/hamarkameratene-vs-lillestrom/2d9vaq",
+          "category": "近期状态与赛程"
         },
         {
           "title": "HamKam vs Lillestrøm Prediction & Odds | Eliteserien, 25/05/2026",
           "url": "https://eaglepredict.com/predictions/match/hamkam-vs-lillestrom-prediction-eliteserien-25-05-2026",
-          "category": "近期状态与赛程"
-        },
-        {
-          "title": "HamKam vs Lillestrøm: Match results live",
-          "url": "https://footballtoday.net/results/hamarkameratene-fotball-vs-lillestrom-sk",
-          "category": "近期状态与赛程"
-        },
-        {
-          "title": "HamKam vs Lillestrøm Football Betting Tips",
-          "url": "https://www.sportsbettingam.com/hamkam-vs-lillestrom",
           "category": "近期状态与赛程"
         }
       ],
@@ -95,35 +100,44 @@
         "model": "deepseek-chat"
       },
       "research": {
-        "summary": "本场为2026赛季挪威超级联赛第28轮，Lillestrøm主场对阵HamKam，开赛时间为2026-12-01 02:00（对应摘要中的11月30日18:00 UTC）。可核验信息集中在伤停名单与联赛轮次，积分排名与近期战绩的摘要存在赛季阶段不一致，无法作为本场赛前依据。",
+        "summary": "本场为挪威超级联赛 Lillestrøm 对阵 HamKam，开赛时间按用户指定为 2026-12-01 02:00（部分来源标注为 11 月 30 日 18:00 UTC）。可验证信息显示 Lillestrøm 排名第 4、积 48 分，HamKam 排名第 11、积 31 分，前者争夺欧战资格、后者需远离降级区。伤停方面有 Ibrahimaj 停赛及多名球员膝伤缺阵的报道，但不同来源对伤停名单与近期战绩存在矛盾，需以官方赛前名单为准。",
         "competition_context": [
-          "赛事为挪威超级联赛（Eliteserien）第28轮，比赛场地为Åråsen Stadion。",
-          "摘要中积分榜数据分别对应第8至10轮等不同阶段，未提供与本场第28轮一致的赛前积分排名。"
+          "赛事为挪威超级联赛（Eliteserien）。",
+          "Lillestrøm 排名第 4，积 48 分，处于欧协联资格赛区。",
+          "HamKam 排名第 11，积 31 分。",
+          "联赛规则：第 1-2 名为欧冠资格赛，第 3-4 名为欧协联资格赛，第 14 名为降级附加赛，第 15-16 名降级。",
+          "双方最近一次交锋为 2026 年 5 月 25 日 HamKam 2-0 Lillestrøm。"
         ],
         "motivation_evidence": [
-          "摘要仅给出联赛排名规则：第1、2名进入欧冠资格赛，第3、4名进入欧协联资格赛，第14名参加保级附加赛，第15、16名降级；未提供两队在本场前的具体积分与排名。"
+          "Lillestrøm 排名第 4，需争取欧协联资格赛席位。",
+          "HamKam 排名第 11，需进一步远离降级区。"
         ],
         "form_schedule": [
-          "Sports Mole提到HamKam最近12场仅1场零封，该零封来自与Lillestrøm的首回合0-0。",
-          "摘要未提供两队在本场前的明确近期战绩序列或休息天数。"
+          "BBC 列出 HamKam 近期联赛：负 Fredrikstad 1-2、胜 Vålerenga 1-0、平 Kristiansund 1-1、胜 Start 2-1。",
+          "BBC 列出 Lillestrøm 近期联赛：负 Kristiansund 1-2、胜 Sandefjord 3-1、负 Rosenborg 0-2、胜 Sarpsborg 08 4-（比分不完整）。",
+          "statz.ai 称 HamKam 近 5 场 1 胜 2 平 2 负，进 5 球失 7 球，最近一场为 11 月 21 日主场 0-0 平 Fredrikstad。",
+          "statz.ai 称 Lillestrøm 近 5 场全胜，进 11 球失 4 球，最近一场为客场 2-0 胜 Sarpsborg 08。",
+          "未提供明确的休息天数信息。"
         ],
         "confirmed": [
-          "Lillestrøm方面：Ylldren Ibrahimaj停赛，Daniel Bassi受伤，Espen Garnås膝伤赛季报销。",
-          "HamKam方面：Mohamed Ofkir膝伤、Markus Johnsgård膝伤，均预计2026-12-31回归。",
-          "Sports Mole提到HamKam中场Tore Andre Sørås在对阵Stabæk的胜利中受伤离场。"
+          "Lillestrøm 的 Ylldren Ibrahimaj 停赛。",
+          "Lillestrøm 的 Daniel Bassi 因伤缺阵。",
+          "Lillestrøm 的 Espen Garnås 因伤缺阵。",
+          "HamKam 的 Mohamed Ofkir 因伤缺阵。",
+          "HamKam 的 Markus Johnsgård 因伤缺阵。"
         ],
         "uncertain": [
-          "Ylldren Ibrahimaj在部分摘要中标注为黄牌累计、预计2026-12-06回归，与停赛表述不完全一致。",
-          "Espen Garnås的伤情在不同摘要中分别写为膝伤预计2026-12-31回归和赛季报销。",
-          "Daniel Bassi的伤情仅见于一处摘要，缺少其他来源交叉确认。",
-          "Tore Andre Sørås的伤情严重程度与是否缺阵本场未明确。",
-          "双方首回合比分仅见0-0的表述，未提供该场比赛的日期与轮次确认。"
+          "开赛时间存在差异：用户指定 2026-12-01 02:00，部分来源标注 2026 年 11 月 30 日 18:00 UTC。",
+          "Ibrahimaj 的缺阵原因在不同来源中分别记为黄牌停赛与停赛，具体停赛依据未明确。",
+          "Espen Garnås 的预计回归日期在不同来源中分别记为 2026-12-31 与未明确。",
+          "Lillestrøm 与 HamKam 的近期战绩在不同来源间存在矛盾（如 statz.ai 称 Lillestrøm 近 5 场全胜，BBC 列出其近期有负场）。",
+          "双方历史交锋总战绩在不同来源间不一致（FotMob 称 Lillestrøm 8 胜 4 平 4 负，statz.ai 称近 6 次各 2 胜 2 平）。"
         ],
         "risks": [
-          "部分摘要的积分榜与近期战绩对应2026年5月或赛季前段，与本场第28轮时间不匹配，不能直接用于本场赛前判断。",
-          "伤停信息主要来自预测类网站，缺少俱乐部官方公告确认。",
-          "开赛时间存在时区差异：用户给出2026-12-01 02:00，摘要写11月30日18:00 UTC，需以官方赛程为准。",
-          "摘要未提供本场裁判、天气、场地状态等可能影响比赛的信息。"
+          "伤停信息主要来自预测类网站，非俱乐部官方公告，赛前名单可能变化。",
+          "部分来源的近期战绩与历史交锋数据互相矛盾，可靠性存疑。",
+          "开赛时间与日期在不同来源间不一致，需以官方赛程为准。",
+          "未检索到官方赛果或官方伤停公告，confirmed 字段仅基于摘要中明确列出的缺阵信息。"
         ]
       }
     },
