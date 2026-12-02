@@ -47240,5 +47240,41 @@
       "global_composite_score": 0.1125118393869977,
       "is_global": false
     }
+  },
+  {
+    "key": "周四002|2026-12-04 04:00",
+    "locked_at": "2026-12-02T17:45:46.325684+08:00",
+    "status": "locked",
+    "code": "周四002",
+    "league": "英超",
+    "kickoff": "2026-12-04 04:00",
+    "home": "热刺",
+    "away": "富勒姆",
+    "china_1x2": [
+      1.62,
+      3.6,
+      4.1
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周四003|2026-12-04 04:00",
+    "locked_at": "2026-12-02T17:45:46.325684+08:00",
+    "status": "locked",
+    "code": "周四003",
+    "league": "意杯",
+    "kickoff": "2026-12-04 04:00",
+    "home": "尤文图斯",
+    "away": "萨索洛",
+    "china_1x2": [
+      1.24,
+      5.0,
+      7.5
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
   }
 ]

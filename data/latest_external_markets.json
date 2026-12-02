@@ -1,11 +1,4 @@
 {
-  "2043188": {
-    "available": false,
-    "errors": [
-      "soccer_uefa_champs_league:RuntimeError",
-      "soccer_brazil_campeonato:RuntimeError"
-    ]
-  },
   "2043189": {
     "available": false,
     "errors": [
@@ -70,6 +63,20 @@
     ]
   },
   "2043198": {
+    "available": false,
+    "errors": [
+      "soccer_uefa_champs_league:RuntimeError",
+      "soccer_brazil_campeonato:RuntimeError"
+    ]
+  },
+  "2043199": {
+    "available": false,
+    "errors": [
+      "soccer_uefa_champs_league:RuntimeError",
+      "soccer_brazil_campeonato:RuntimeError"
+    ]
+  },
+  "2043200": {
     "available": false,
     "errors": [
       "soccer_uefa_champs_league:RuntimeError",
