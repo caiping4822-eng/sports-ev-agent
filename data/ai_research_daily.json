@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "pipeline_version": 9,
-  "updated_at": "2026-12-04T09:53:37.670477+08:00",
+  "updated_at": "2026-12-05T04:04:59.514050+08:00",
   "events": [
     {
-      "code": "周五001",
-      "match": "FC东京 vs 川崎前锋",
+      "code": "周六001",
+      "match": "浦和红钻 vs 名古屋鲸",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -28,8 +28,8 @@
       }
     },
     {
-      "code": "周五002",
-      "match": "比勒菲 vs 德累斯顿",
+      "code": "周六002",
+      "match": "札幌冈萨 vs 新泻天鹅",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -52,8 +52,8 @@
       }
     },
     {
-      "code": "周五003",
-      "match": "莫尔德 vs 维京",
+      "code": "周六003",
+      "match": "大阪樱花 vs 水户蜀葵",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -76,8 +76,8 @@
       }
     },
     {
-      "code": "周五004",
-      "match": "特尔斯达 vs 格罗宁根",
+      "code": "周六004",
+      "match": "西悉尼 vs 珀斯光荣",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -100,8 +100,8 @@
       }
     },
     {
-      "code": "周五005",
-      "match": "奥斯 vs 阿尔梅勒",
+      "code": "周六006",
+      "match": "桑德竞技 vs 拉科",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -124,8 +124,8 @@
       }
     },
     {
-      "code": "周五006",
-      "match": "拜仁 vs 帕德博恩",
+      "code": "周六007",
+      "match": "蒙扎 vs 科莫",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -148,8 +148,8 @@
       }
     },
     {
-      "code": "周五007",
-      "match": "博洛尼亚 vs 罗马",
+      "code": "周六008",
+      "match": "莱红牛 vs 美因茨",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -172,8 +172,8 @@
       }
     },
     {
-      "code": "周五008",
-      "match": "图卢兹 vs 巴黎圣曼",
+      "code": "周六009",
+      "match": "奥格斯堡 vs 科隆",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -196,8 +196,8 @@
       }
     },
     {
-      "code": "周五009",
-      "match": "谢菲联 vs 西汉姆联",
+      "code": "周六010",
+      "match": "柏林联合 vs 汉堡",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -220,8 +220,587 @@
       }
     },
     {
-      "code": "周五010",
-      "match": "阿拉维斯 vs 西班牙人",
+      "code": "周六011",
+      "match": "弗赖堡 vs 霍芬海姆",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周六017",
+      "match": "弗洛西诺 vs 国际米兰",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周六018",
+      "match": "法兰克福 vs 不来梅",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周六019",
+      "match": "圣克拉拉 vs 波尔图",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周六020",
+      "match": "阿尔克马 vs 埃因霍温",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周六021",
+      "match": "斯特拉斯 vs 洛里昂",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周六022",
+      "match": "巴黎FC vs 勒芒",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日001",
+      "match": "广岛三箭 vs 神户胜利",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日002",
+      "match": "全北现代 vs 仁川联队",
+      "status": "有效来源 10 个（伤停/背景/赛程三路）",
+      "sources": [
+        {
+          "title": "Incheon United vs Jeonbuk Hyundai Motors FC - live score, predicted lineups and H2H stats",
+          "url": "https://www.fotmob.com/matches/jeonbuk-hyundai-motors-fc-vs-incheon-united/7fpyp49",
+          "category": "伤停与阵容"
+        },
+        {
+          "title": "Preview: Jeonbuk Hyundai Motors vs Incheon United - K League United | South Korean football news, opinions, match previews and score predictions",
+          "url": "http://www.kleagueunited.com/2019/04/preview-jeonbuk-hyundai-motors-vs.html",
+          "category": "伤停与阵容"
+        },
+        {
+          "title": "Moltips - KOR D1: Incheon United vs Jeonbuk Hyundai Motors Pre-match Analysis",
+          "url": "https://www.moltips.com/en/articles/2026-07-18-incheon-united-vs-jeonbuk-hyundai-motors-2929659-en",
+          "category": "伤停与阵容"
+        },
+        {
+          "title": "Preview: Incheon United vs. Jeonbuk Hyundai Motors | OneFootball",
+          "url": "https://onefootball.com/en/news/preview-incheon-united-vs-jeonbuk-hyundai-motors-38550762",
+          "category": "伤停与阵容"
+        },
+        {
+          "title": "Lineups of match: Jeonbuk Hyundai Motors 1:2 Incheon United - 21 April 2026",
+          "url": "https://live-result.com/football/matches/match1725651_Jeonbuk_Hyundai_Motors-Incheon_United-online/lineups",
+          "category": "伤停与阵容"
+        },
+        {
+          "title": "🔴 Live Incheon United Club vs Jeonbuk Hyundai Motors | K League 1",
+          "url": "https://www.youtube.com/watch?v=TTTrru19aCk",
+          "category": "联赛背景与战意依据"
+        },
+        {
+          "title": "Jeonbuk Hyundai Motors FC Tables & Standings - 2026 | Goal.com English Saudi Arabia",
+          "url": "https://www.goal.com/en-sa/team/jeonbuk-hyundai-motors-fc/table/cc7oug4s891gcp1r4mh00rw7x",
+          "category": "联赛背景与战意依据"
+        },
+        {
+          "title": "Jeonbuk Hyundai Motors FC Tables & Standings - 2026 | Goal.com Nigeria",
+          "url": "https://www.goal.com/en-ng/team/jeonbuk-hyundai-motors-fc/table/cc7oug4s891gcp1r4mh00rw7x",
+          "category": "联赛背景与战意依据"
+        },
+        {
+          "title": "Jeonbuk Hyundai Motors vs Incheon United Odds & Stats — K-League 1, 06.12.2026",
+          "url": "https://oddsfan.com/football/event/jeonbuk-hyundai-motors-vs-incheon-united",
+          "category": "近期状态与赛程"
+        },
+        {
+          "title": "Jeonbuk Hyundai Motors vs Incheon United Prediction & H2H - Who Wins? | Football",
+          "url": "https://matchstat.com/predictions-tips/football-soccer/incheon-united/jeonbuk-hyundai-motors/7648/6908",
+          "category": "近期状态与赛程"
+        }
+      ],
+      "valid": true,
+      "deepseek": {
+        "success": true,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat"
+      },
+      "research": {
+        "summary": "提供的搜索摘要存在明显时间与主客队矛盾：部分材料指向2026赛季K联赛，另一些为2019年旧预览或2026年4月已结束比赛，且比赛标题主客队与用户给定方向相反。可确认的仅为两队同处K联赛1、积分榜位置接近，以及若干历史交锋比分；伤停与近期状态信息互相冲突，无法作为可靠赛前依据。",
+        "competition_context": [
+          "K League 1（K联赛1）赛事背景，Jeonbuk Hyundai Motors与Incheon United为同联赛球队。",
+          "Goal.com积分榜显示（37轮后）：Jeonbuk Hyundai Motors第5位，52分，13胜13平11负，进47球失38球；Incheon United第6位，52分，14胜10平13负，进47球失42球。",
+          "另一来源称Incheon United第8位33分、Jeonbuk Hyundai Motors第2位38分，与上述积分榜数据不一致。",
+          "历史交锋（oddsfan）：2026-08-30 Incheon United 1-1 Jeonbuk Hyundai Motors；2026-07-18 Incheon United 1-0 Jeonbuk Hyundai Motors；2026-04-21 Jeonbuk Hyundai Motors 1-2 Incheon United。"
+        ],
+        "motivation_evidence": [
+          "积分榜显示两队同积52分、排名相邻（第5与第6），存在排名直接竞争关系。",
+          "有摘要称Jeonbuk若输给Incheon可能跌至第5位，但该表述与另一积分榜来源的排名不一致，战意依据存在矛盾。"
+        ],
+        "form_schedule": [
+          "Jeonbuk Hyundai Motors近期赛果（oddsfan）：2026-12-02 1-0胜Gamba Osaka；2026-11-29 2-1胜Ulsan Hyundai Horang-i；2026-11-25 0-3负Kashima Antlers。",
+          "Incheon United近期状态（matchstat）标注为D、D、D、W、L，但未给出具体日期与对手。",
+          "未提供明确的休息天数数据。"
+        ],
+        "confirmed": [
+          "历史赛果：2026-04-21 Jeonbuk Hyundai Motors 1-2 Incheon United。",
+          "历史赛果：2026-07-18 Incheon United 1-0 Jeonbuk Hyundai Motors。",
+          "历史赛果：2026-08-30 Incheon United 1-1 Jeonbuk Hyundai Motors。"
+        ],
+        "uncertain": [
+          "Jeonbuk Hyundai Motors与Incheon United的具体伤停、停赛名单：不同摘要分别提及Gustavo、Lee Dongjun、Shin Jinho、Harrison Delbridge、Lee Myungjoo、Gerso、Stefan Mugoša、Nam Jun-jae、Kim Dong-min等，但多数来自旧文或非本场明确信息，无法确认适用于2026-12-06。",
+          "FotMob给出的Jeonbuk首发为预测阵容，并非官方确认首发。",
+          "比赛主客队方向：用户给定为Jeonbuk Hyundai Motors vs Incheon United，但多条摘要标题写作Incheon United vs Jeonbuk Hyundai Motors，需核实。",
+          "两队当前积分与排名存在两套互相矛盾的数据。"
+        ],
+        "risks": [
+          "搜索摘要时间跨度大，包含2019年旧预览与2026年已结束比赛，不能直接用于2026-12-06赛前核验。",
+          "部分来源（YouTube、Moltips、matchstat）权威性不足或信息不完整，伤停与状态数据可信度低。",
+          "积分榜数据存在冲突（52分第5/第6 vs 33分第8/38分第2），影响战意与排名判断。",
+          "主客队顺序在多个来源中与用户给定方向相反，存在赛程信息错配风险。",
+          "未取得官方伤停公告或官方首发，阵容相关结论均不可确认。"
+        ]
+      }
+    },
+    {
+      "code": "周日003",
+      "match": "悉尼FC vs 墨胜利",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日005",
+      "match": "海伦芬 vs 坎布尔",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日006",
+      "match": "热那亚 vs 都灵",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日008",
+      "match": "奥萨苏纳 vs 埃尔切",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日009",
+      "match": "前进之鹰 vs 特温特",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日012",
+      "match": "拉齐奥 vs 亚特兰大",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日013",
+      "match": "特鲁瓦 vs 里昂",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日014",
+      "match": "沙尔克 vs 多特蒙德",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日015",
+      "match": "阿马多拉 vs 吉维森特",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日017",
+      "match": "埃弗斯堡 vs 斯图加特",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日020",
+      "match": "AC米兰 vs 帕尔马",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日021",
+      "match": "马赛 vs 尼斯",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周日022",
+      "match": "马竞 vs 贝蒂斯",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
