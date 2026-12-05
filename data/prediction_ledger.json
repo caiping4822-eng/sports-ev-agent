@@ -48432,5 +48432,473 @@
       "is_global": false,
       "probability_source": "历史补录，不计入真实ROI"
     }
+  },
+  {
+    "key": "周六005|2026-12-05 20:30",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周六005",
+    "league": "英超",
+    "kickoff": "2026-12-05 20:30",
+    "home": "切尔西",
+    "away": "利物浦",
+    "china_1x2": [
+      3.08,
+      3.5,
+      1.89
+    ],
+    "avg_1x2": [
+      3.24,
+      3.82,
+      2.05
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "客胜",
+      "odds": 1.89,
+      "probability": 0.4409643274810241,
+      "market_probability": 0.4609643274810241,
+      "base_probability": 0.4409643274810241,
+      "ev": -0.16657742106086448,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.3351328888855783,
+      "is_global": true
+    }
+  },
+  {
+    "key": "周六012|2026-12-05 23:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周六012",
+    "league": "英超",
+    "kickoff": "2026-12-05 23:00",
+    "home": "利兹联",
+    "away": "伊维奇",
+    "china_1x2": [
+      1.29,
+      4.6,
+      6.8
+    ],
+    "avg_1x2": [
+      1.44,
+      4.6,
+      6.77
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "平",
+      "odds": 4.6,
+      "probability": 0.18517396684822418,
+      "market_probability": 0.20517396684822417,
+      "base_probability": 0.18517396684822418,
+      "ev": -0.14819975249816886,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.14073221480465037,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六013|2026-12-05 23:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周六013",
+    "league": "英超",
+    "kickoff": "2026-12-05 23:00",
+    "home": "曼联",
+    "away": "考文垂",
+    "china_1x2": [
+      1.42,
+      4.4,
+      4.8
+    ],
+    "avg_1x2": [
+      1.54,
+      4.55,
+      5.28
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "平",
+      "odds": 4.4,
+      "probability": 0.18762878489972476,
+      "market_probability": 0.20762878489972475,
+      "base_probability": 0.18762878489972476,
+      "ev": -0.174433346441211,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.14259787652379083,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六014|2026-12-05 23:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周六014",
+    "league": "英超",
+    "kickoff": "2026-12-05 23:00",
+    "home": "伯恩茅斯",
+    "away": "赫尔城",
+    "china_1x2": [
+      1.2,
+      5.25,
+      8.75
+    ],
+    "avg_1x2": [
+      1.37,
+      4.97,
+      7.86
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "平",
+      "odds": 5.25,
+      "probability": 0.1701121619736835,
+      "market_probability": 0.1901121619736835,
+      "base_probability": 0.1701121619736835,
+      "ev": -0.10691114963816162,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.12928524309999948,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六015|2026-12-05 23:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周六015",
+    "league": "英超",
+    "kickoff": "2026-12-05 23:00",
+    "home": "维拉",
+    "away": "水晶宫",
+    "china_1x2": [
+      1.49,
+      3.95,
+      4.65
+    ],
+    "avg_1x2": [
+      1.67,
+      4.08,
+      4.71
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "平",
+      "odds": 3.95,
+      "probability": 0.21205324506359138,
+      "market_probability": 0.23205324506359137,
+      "base_probability": 0.21205324506359138,
+      "ev": -0.16238968199881398,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.16116046624832944,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六016|2026-12-05 23:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周六016",
+    "league": "挪超",
+    "kickoff": "2026-12-05 23:00",
+    "home": "奥勒松",
+    "away": "博德闪耀",
+    "china_1x2": null,
+    "avg_1x2": [
+      9.27,
+      7.2,
+      1.2
+    ],
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周六023|2026-12-06 04:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周六023",
+    "league": "英超",
+    "kickoff": "2026-12-06 04:00",
+    "home": "布伦特",
+    "away": "曼城",
+    "china_1x2": [
+      3.35,
+      3.75,
+      1.74
+    ],
+    "avg_1x2": [
+      3.25,
+      3.81,
+      2.05
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "主胜",
+      "odds": 3.35,
+      "probability": 0.27083427975647445,
+      "market_probability": 0.29083427975647447,
+      "base_probability": 0.27083427975647445,
+      "ev": -0.09270516281581054,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.20583405261492058,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周日004|2026-12-06 15:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周日004",
+    "league": "日职联",
+    "kickoff": "2026-12-06 15:00",
+    "home": "町田泽维",
+    "away": "冈山绿雉",
+    "china_1x2": [
+      1.59,
+      3.4,
+      4.65
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周日007|2026-12-06 20:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周日007",
+    "league": "英冠",
+    "kickoff": "2026-12-06 20:00",
+    "home": "伯恩利",
+    "away": "普雷斯顿",
+    "china_1x2": [
+      1.53,
+      3.75,
+      4.56
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周日010|2026-12-06 22:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周日010",
+    "league": "英超",
+    "kickoff": "2026-12-06 22:00",
+    "home": "埃弗顿",
+    "away": "富勒姆",
+    "china_1x2": [
+      2.17,
+      3.0,
+      2.9
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周日011|2026-12-06 22:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周日011",
+    "league": "英超",
+    "kickoff": "2026-12-06 22:00",
+    "home": "纽卡斯尔",
+    "away": "桑德兰",
+    "china_1x2": [
+      1.65,
+      3.35,
+      4.25
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周日016|2026-12-07 00:30",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周日016",
+    "league": "英超",
+    "kickoff": "2026-12-07 00:30",
+    "home": "热刺",
+    "away": "阿森纳",
+    "china_1x2": [
+      3.82,
+      3.3,
+      1.74
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周日018|2026-12-07 01:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周日018",
+    "league": "意甲",
+    "kickoff": "2026-12-07 01:00",
+    "home": "尤文图斯",
+    "away": "乌迪内斯",
+    "china_1x2": [
+      1.29,
+      4.5,
+      7.05
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周日019|2026-12-07 03:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周日019",
+    "league": "巴西杯",
+    "kickoff": "2026-12-07 03:00",
+    "home": "格雷米奥",
+    "away": "帕梅拉斯",
+    "china_1x2": [
+      5.75,
+      3.65,
+      1.45
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周一001|2026-12-08 01:30",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周一001",
+    "league": "意甲",
+    "kickoff": "2026-12-08 01:30",
+    "home": "威尼斯",
+    "away": "萨索洛",
+    "china_1x2": [
+      2.02,
+      3.35,
+      2.9
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周一002|2026-12-08 03:45",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周一002",
+    "league": "意甲",
+    "kickoff": "2026-12-08 03:45",
+    "home": "佛罗伦萨",
+    "away": "卡利亚里",
+    "china_1x2": [
+      1.51,
+      3.75,
+      4.75
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周一003|2026-12-08 03:45",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周一003",
+    "league": "法乙",
+    "kickoff": "2026-12-08 03:45",
+    "home": "罗德兹",
+    "away": "兰斯",
+    "china_1x2": [
+      2.56,
+      3.35,
+      2.22
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周一004|2026-12-08 04:00",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周一004",
+    "league": "西甲",
+    "kickoff": "2026-12-08 04:00",
+    "home": "塞维利亚",
+    "away": "马拉加",
+    "china_1x2": [
+      1.33,
+      4.2,
+      6.7
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周一005|2026-12-08 04:15",
+    "locked_at": "2026-12-05T16:41:14.435919+08:00",
+    "status": "locked",
+    "code": "周一005",
+    "league": "葡超",
+    "kickoff": "2026-12-08 04:15",
+    "home": "阿维卡",
+    "away": "摩雷伦斯",
+    "china_1x2": [
+      1.72,
+      3.25,
+      4.0
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
   }
 ]
