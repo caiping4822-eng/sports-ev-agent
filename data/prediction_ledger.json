@@ -49008,5 +49008,159 @@
       "is_global": false,
       "probability_source": "历史补录，不计入真实ROI"
     }
+  },
+  {
+    "key": "周二001|2026-12-09 01:45",
+    "locked_at": "2026-12-07T17:38:39.471964+08:00",
+    "status": "locked",
+    "code": "周二001",
+    "league": "欧冠",
+    "kickoff": "2026-12-09 01:45",
+    "home": "比利亚雷",
+    "away": "沙巴巴库",
+    "china_1x2": null,
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周二002|2026-12-09 01:45",
+    "locked_at": "2026-12-07T17:38:39.471964+08:00",
+    "status": "locked",
+    "code": "周二002",
+    "league": "欧冠",
+    "kickoff": "2026-12-09 01:45",
+    "home": "维京",
+    "away": "费耶诺德",
+    "china_1x2": [
+      2.34,
+      3.75,
+      2.25
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周二004|2026-12-09 04:00",
+    "locked_at": "2026-12-07T17:38:39.471964+08:00",
+    "status": "locked",
+    "code": "周二004",
+    "league": "欧冠",
+    "kickoff": "2026-12-09 04:00",
+    "home": "罗马",
+    "away": "里斯本",
+    "china_1x2": [
+      1.38,
+      4.57,
+      5.1
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周二005|2026-12-09 04:00",
+    "locked_at": "2026-12-07T17:38:39.471964+08:00",
+    "status": "locked",
+    "code": "周二005",
+    "league": "欧冠",
+    "kickoff": "2026-12-09 04:00",
+    "home": "拜仁",
+    "away": "斯拉维亚",
+    "china_1x2": null,
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周二006|2026-12-09 04:00",
+    "locked_at": "2026-12-07T17:38:39.471964+08:00",
+    "status": "locked",
+    "code": "周二006",
+    "league": "欧冠",
+    "kickoff": "2026-12-09 04:00",
+    "home": "巴塞罗那",
+    "away": "曼城",
+    "china_1x2": [
+      1.84,
+      4.05,
+      2.87
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周二007|2026-12-09 04:00",
+    "locked_at": "2026-12-07T17:38:39.471964+08:00",
+    "status": "locked",
+    "code": "周二007",
+    "league": "欧冠",
+    "kickoff": "2026-12-09 04:00",
+    "home": "那不勒斯",
+    "away": "布鲁日",
+    "china_1x2": [
+      1.6,
+      4.0,
+      3.8
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周二008|2026-12-09 04:00",
+    "locked_at": "2026-12-07T17:38:39.471964+08:00",
+    "status": "locked",
+    "code": "周二008",
+    "league": "欧冠",
+    "kickoff": "2026-12-09 04:00",
+    "home": "维拉",
+    "away": "巴黎圣曼",
+    "china_1x2": [
+      3.45,
+      3.85,
+      1.7
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周二009|2026-12-09 04:00",
+    "locked_at": "2026-12-07T17:38:39.471964+08:00",
+    "status": "locked",
+    "code": "周二009",
+    "league": "欧冠",
+    "kickoff": "2026-12-09 04:00",
+    "home": "雅典AEK",
+    "away": "加拉塔萨",
+    "china_1x2": [
+      2.65,
+      3.55,
+      2.08
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周二010|2026-12-09 04:00",
+    "locked_at": "2026-12-07T17:38:39.471964+08:00",
+    "status": "locked",
+    "code": "周二010",
+    "league": "欧冠",
+    "kickoff": "2026-12-09 04:00",
+    "home": "曼联",
+    "away": "莱红牛",
+    "china_1x2": [
+      1.84,
+      4.0,
+      2.9
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
   }
 ]
