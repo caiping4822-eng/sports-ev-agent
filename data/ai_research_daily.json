@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "pipeline_version": 9,
-  "updated_at": "2026-12-08T02:40:40.360256+08:00",
+  "updated_at": "2026-12-09T01:47:03.962686+08:00",
   "events": [
     {
-      "code": "周二001",
-      "match": "比利亚雷 vs 沙巴巴库",
+      "code": "周三002",
+      "match": "贝蒂斯 vs 科莫",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -28,8 +28,8 @@
       }
     },
     {
-      "code": "周二002",
-      "match": "维京 vs 费耶诺德",
+      "code": "周三004",
+      "match": "埃因霍温 vs 马竞",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -52,8 +52,8 @@
       }
     },
     {
-      "code": "周二004",
-      "match": "罗马 vs 里斯本",
+      "code": "周三005",
+      "match": "LA林茨 vs 费内巴切",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -76,8 +76,8 @@
       }
     },
     {
-      "code": "周二005",
-      "match": "拜仁 vs 斯拉维亚",
+      "code": "周三006",
+      "match": "朗斯 vs 博德闪耀",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -100,8 +100,8 @@
       }
     },
     {
-      "code": "周二006",
-      "match": "巴塞罗那 vs 曼城",
+      "code": "周三007",
+      "match": "斯图加特 vs 里尔",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -124,8 +124,8 @@
       }
     },
     {
-      "code": "周二007",
-      "match": "那不勒斯 vs 布鲁日",
+      "code": "周三008",
+      "match": "利物浦 vs 波尔图",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -148,56 +148,8 @@
       }
     },
     {
-      "code": "周二008",
-      "match": "维拉 vs 巴黎圣曼",
-      "status": "球队别名未确认，AI搜索跳过",
-      "sources": [],
-      "valid": false,
-      "deepseek": {
-        "success": false,
-        "provider": "DeepSeek",
-        "model": "deepseek-chat",
-        "error": "球队别名未确认，未调用"
-      },
-      "research": {
-        "summary": "不进入AI模型",
-        "competition_context": [],
-        "motivation_evidence": [],
-        "form_schedule": [],
-        "confirmed": [],
-        "uncertain": [],
-        "risks": [
-          "球队映射不足"
-        ]
-      }
-    },
-    {
-      "code": "周二009",
-      "match": "雅典AEK vs 加拉塔萨",
-      "status": "球队别名未确认，AI搜索跳过",
-      "sources": [],
-      "valid": false,
-      "deepseek": {
-        "success": false,
-        "provider": "DeepSeek",
-        "model": "deepseek-chat",
-        "error": "球队别名未确认，未调用"
-      },
-      "research": {
-        "summary": "不进入AI模型",
-        "competition_context": [],
-        "motivation_evidence": [],
-        "form_schedule": [],
-        "confirmed": [],
-        "uncertain": [],
-        "risks": [
-          "球队映射不足"
-        ]
-      }
-    },
-    {
-      "code": "周二010",
-      "match": "曼联 vs 莱红牛",
+      "code": "周三009",
+      "match": "多特蒙德 vs 国际米兰",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,

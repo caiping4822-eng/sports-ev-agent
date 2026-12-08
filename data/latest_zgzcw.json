@@ -1,286 +1,10 @@
 {
-  "updated_at": "2026-12-08 19:32",
+  "updated_at": "2026-12-09 01:46",
   "events": [
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.014407+08:00",
-      "source_match_id": "2043332",
-      "analysis_match_id": "4628554",
-      "code": "周二001",
-      "league": "欧冠",
-      "deadline": "2026-12-08 21:40",
-      "kickoff": "2026-12-09 01:45",
-      "home": "比利亚雷",
-      "away": "沙巴巴库",
-      "markets": [
-        {
-          "market": "handicap_1x2",
-          "line": "-2",
-          "home_win": 1.82,
-          "draw": 4.17,
-          "away_win": 2.86
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.014679+08:00",
-      "source_match_id": "2043333",
-      "analysis_match_id": "4628549",
-      "code": "周二002",
-      "league": "欧冠",
-      "deadline": "2026-12-08 21:40",
-      "kickoff": "2026-12-09 01:45",
-      "home": "维京",
-      "away": "费耶诺德",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 1.75,
-          "draw": 4.05,
-          "away_win": 3.12
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "+1",
-          "home_win": 1.25,
-          "draw": 5.5,
-          "away_win": 6.35
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.014797+08:00",
-      "source_match_id": "2043334",
-      "analysis_match_id": "4563735",
-      "code": "周二003",
-      "league": "英冠",
-      "deadline": "2026-12-08 21:40",
-      "kickoff": "2026-12-09 03:45",
-      "home": "女王巡游",
-      "away": "狼队",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 3.4,
-          "draw": 3.25,
-          "away_win": 1.86
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "+1",
-          "home_win": 1.7,
-          "draw": 3.25,
-          "away_win": 4.1
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.014907+08:00",
-      "source_match_id": "2043335",
-      "analysis_match_id": "4628380",
-      "code": "周二004",
-      "league": "欧冠",
-      "deadline": "2026-12-08 21:40",
-      "kickoff": "2026-12-09 04:00",
-      "home": "罗马",
-      "away": "里斯本",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 1.31,
-          "draw": 4.9,
-          "away_win": 5.8
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "-1",
-          "home_win": 2.15,
-          "draw": 3.3,
-          "away_win": 2.7
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.015003+08:00",
-      "source_match_id": "2043336",
-      "analysis_match_id": "4628399",
-      "code": "周二005",
-      "league": "欧冠",
-      "deadline": "2026-12-08 21:40",
-      "kickoff": "2026-12-09 04:00",
-      "home": "拜仁",
-      "away": "斯拉维亚",
-      "markets": [
-        {
-          "market": "handicap_1x2",
-          "line": "-2",
-          "home_win": 1.91,
-          "draw": 4.25,
-          "away_win": 2.63
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.015107+08:00",
-      "source_match_id": "2043337",
-      "analysis_match_id": "4628392",
-      "code": "周二006",
-      "league": "欧冠",
-      "deadline": "2026-12-08 21:40",
-      "kickoff": "2026-12-09 04:00",
-      "home": "巴塞罗那",
-      "away": "曼城",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 1.85,
-          "draw": 3.77,
-          "away_win": 3.0
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "-1",
-          "home_win": 3.4,
-          "draw": 3.9,
-          "away_win": 1.7
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.015212+08:00",
-      "source_match_id": "2043338",
-      "analysis_match_id": "4628465",
-      "code": "周二007",
-      "league": "欧冠",
-      "deadline": "2026-12-08 21:40",
-      "kickoff": "2026-12-09 04:00",
-      "home": "那不勒斯",
-      "away": "布鲁日",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 1.6,
-          "draw": 4.0,
-          "away_win": 3.8
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "-1",
-          "home_win": 2.83,
-          "draw": 3.6,
-          "away_win": 1.97
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.015316+08:00",
-      "source_match_id": "2043339",
-      "analysis_match_id": "4628384",
-      "code": "周二008",
-      "league": "欧冠",
-      "deadline": "2026-12-08 21:40",
-      "kickoff": "2026-12-09 04:00",
-      "home": "维拉",
-      "away": "巴黎圣曼",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 3.64,
-          "draw": 4.1,
-          "away_win": 1.61
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "+1",
-          "home_win": 1.95,
-          "draw": 3.6,
-          "away_win": 2.87
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.015418+08:00",
-      "source_match_id": "2043340",
-      "analysis_match_id": "4628357",
-      "code": "周二009",
-      "league": "欧冠",
-      "deadline": "2026-12-08 21:40",
-      "kickoff": "2026-12-09 04:00",
-      "home": "雅典AEK",
-      "away": "加拉塔萨",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 2.55,
-          "draw": 3.45,
-          "away_win": 2.19
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "+1",
-          "home_win": 1.5,
-          "draw": 3.85,
-          "away_win": 4.7
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.015557+08:00",
-      "source_match_id": "2043341",
-      "analysis_match_id": "4628462",
-      "code": "周二010",
-      "league": "欧冠",
-      "deadline": "2026-12-08 21:40",
-      "kickoff": "2026-12-09 04:00",
-      "home": "曼联",
-      "away": "莱红牛",
-      "markets": [
-        {
-          "market": "1X2",
-          "line": "0",
-          "home_win": 1.82,
-          "draw": 4.05,
-          "away_win": 2.92
-        },
-        {
-          "market": "handicap_1x2",
-          "line": "-1",
-          "home_win": 3.35,
-          "draw": 3.9,
-          "away_win": 1.71
-        }
-      ]
-    },
-    {
-      "source": "zgzcw_public_page",
-      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.015669+08:00",
+      "captured_at": "2026-12-09T01:46:58.881108+08:00",
       "source_match_id": "2043342",
       "analysis_match_id": "4628403",
       "code": "周三002",
@@ -309,7 +33,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.015772+08:00",
+      "captured_at": "2026-12-09T01:46:58.881333+08:00",
       "source_match_id": "2043344",
       "analysis_match_id": "4628472",
       "code": "周三004",
@@ -338,7 +62,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.015874+08:00",
+      "captured_at": "2026-12-09T01:46:58.881445+08:00",
       "source_match_id": "2043345",
       "analysis_match_id": "4628442",
       "code": "周三005",
@@ -367,7 +91,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.015976+08:00",
+      "captured_at": "2026-12-09T01:46:58.881550+08:00",
       "source_match_id": "2043346",
       "analysis_match_id": "4628446",
       "code": "周三006",
@@ -396,7 +120,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.016077+08:00",
+      "captured_at": "2026-12-09T01:46:58.881653+08:00",
       "source_match_id": "2043347",
       "analysis_match_id": "4628541",
       "code": "周三007",
@@ -425,7 +149,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.016177+08:00",
+      "captured_at": "2026-12-09T01:46:58.881755+08:00",
       "source_match_id": "2043348",
       "analysis_match_id": "4628453",
       "code": "周三008",
@@ -454,7 +178,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-08T19:32:43.016277+08:00",
+      "captured_at": "2026-12-09T01:46:58.881856+08:00",
       "source_match_id": "2043349",
       "analysis_match_id": "4628416",
       "code": "周三009",
