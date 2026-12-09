@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "pipeline_version": 9,
-  "updated_at": "2026-12-09T01:47:03.962686+08:00",
+  "updated_at": "2026-12-10T04:06:36.142300+08:00",
   "events": [
     {
-      "code": "周三002",
-      "match": "贝蒂斯 vs 科莫",
+      "code": "周四001",
+      "match": "马赛 vs 塞尔塔",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -28,8 +28,8 @@
       }
     },
     {
-      "code": "周三004",
-      "match": "埃因霍温 vs 马竞",
+      "code": "周四002",
+      "match": "比亚韦 vs 水晶宫",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -52,8 +52,8 @@
       }
     },
     {
-      "code": "周三005",
-      "match": "LA林茨 vs 费内巴切",
+      "code": "周四003",
+      "match": "安德莱赫 vs 霍芬海姆",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -76,8 +76,8 @@
       }
     },
     {
-      "code": "周三006",
-      "match": "朗斯 vs 博德闪耀",
+      "code": "周四004",
+      "match": "阿尔克马 vs 格风暴",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -100,8 +100,8 @@
       }
     },
     {
-      "code": "周三007",
-      "match": "斯图加特 vs 里尔",
+      "code": "周四006",
+      "match": "AC米兰 vs 桑德兰",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -124,8 +124,8 @@
       }
     },
     {
-      "code": "周三008",
-      "match": "利物浦 vs 波尔图",
+      "code": "周四007",
+      "match": "里昂 vs 圣吉联合",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -148,8 +148,32 @@
       }
     },
     {
-      "code": "周三009",
-      "match": "多特蒙德 vs 国际米兰",
+      "code": "周四008",
+      "match": "勒沃库森 vs 贝西克塔",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周四009",
+      "match": "伯恩茅斯 vs 比尔森",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
