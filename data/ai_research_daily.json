@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "pipeline_version": 9,
-  "updated_at": "2026-12-10T04:06:36.142300+08:00",
+  "updated_at": "2026-12-11T06:04:05.392333+08:00",
   "events": [
     {
-      "code": "周四001",
-      "match": "马赛 vs 塞尔塔",
+      "code": "周五001",
+      "match": "阿德莱德 vs 麦克阿瑟",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -28,8 +28,8 @@
       }
     },
     {
-      "code": "周四002",
-      "match": "比亚韦 vs 水晶宫",
+      "code": "周五002",
+      "match": "珀斯光荣 vs 墨尔本城",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -52,8 +52,8 @@
       }
     },
     {
-      "code": "周四003",
-      "match": "安德莱赫 vs 霍芬海姆",
+      "code": "周五003",
+      "match": "马格德堡 vs 纽伦堡",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -76,8 +76,8 @@
       }
     },
     {
-      "code": "周四004",
-      "match": "阿尔克马 vs 格风暴",
+      "code": "周五004",
+      "match": "汉堡 vs 沙尔克",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -100,8 +100,8 @@
       }
     },
     {
-      "code": "周四006",
-      "match": "AC米兰 vs 桑德兰",
+      "code": "周五005",
+      "match": "乌迪内斯 vs 弗洛西诺",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -124,8 +124,8 @@
       }
     },
     {
-      "code": "周四007",
-      "match": "里昂 vs 圣吉联合",
+      "code": "周五006",
+      "match": "欧塞尔 vs 图卢兹",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -148,8 +148,8 @@
       }
     },
     {
-      "code": "周四008",
-      "match": "勒沃库森 vs 贝西克塔",
+      "code": "周五007",
+      "match": "博尔顿 vs 雷克瑟姆",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -172,8 +172,8 @@
       }
     },
     {
-      "code": "周四009",
-      "match": "伯恩茅斯 vs 比尔森",
+      "code": "周五008",
+      "match": "埃尔切 vs 塞维利亚",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
