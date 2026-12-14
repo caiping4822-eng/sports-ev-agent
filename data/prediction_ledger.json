@@ -51240,5 +51240,23 @@
       "is_global": false,
       "probability_source": "历史补录，不计入真实ROI"
     }
+  },
+  {
+    "key": "周二001|2026-12-15 16:30",
+    "locked_at": "2026-12-14T23:26:42.290063+08:00",
+    "status": "locked",
+    "code": "周二001",
+    "league": "澳超",
+    "kickoff": "2026-12-15 16:30",
+    "home": "阿德莱德",
+    "away": "布里斯班",
+    "china_1x2": [
+      1.96,
+      3.56,
+      2.87
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
   }
 ]
