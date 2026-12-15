@@ -1,32 +1,148 @@
 {
-  "updated_at": "2026-12-15 08:48",
+  "updated_at": "2026-12-15 17:08",
   "events": [
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-15T08:48:52.298872+08:00",
-      "source_match_id": "2043487",
-      "analysis_match_id": "4590465",
-      "code": "周二001",
-      "league": "澳超",
-      "deadline": "2026-12-15 16:10",
-      "kickoff": "2026-12-15 16:30",
-      "home": "阿德莱德",
-      "away": "布里斯班",
+      "captured_at": "2026-12-15T17:08:23.899072+08:00",
+      "source_match_id": "2043488",
+      "analysis_match_id": "4555352",
+      "code": "周三001",
+      "league": "日职联",
+      "deadline": "2026-12-16 17:40",
+      "kickoff": "2026-12-16 18:00",
+      "home": "大阪钢巴",
+      "away": "柏太阳神",
       "markets": [
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 1.96,
-          "draw": 3.56,
-          "away_win": 2.87
+          "home_win": 3.52,
+          "draw": 3.6,
+          "away_win": 1.73
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "+1",
+          "home_win": 1.82,
+          "draw": 3.5,
+          "away_win": 3.3
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-15T17:08:23.899249+08:00",
+      "source_match_id": "2043489",
+      "analysis_match_id": "4555326",
+      "code": "周三002",
+      "league": "日职联",
+      "deadline": "2026-12-16 17:40",
+      "kickoff": "2026-12-16 18:00",
+      "home": "鹿岛鹿角",
+      "away": "町田泽维",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 2.31,
+          "draw": 3.05,
+          "away_win": 2.64
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 3.77,
-          "draw": 3.95,
-          "away_win": 1.61
+          "home_win": 5.4,
+          "draw": 3.85,
+          "away_win": 1.44
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-15T17:08:23.899336+08:00",
+      "source_match_id": "2043491",
+      "analysis_match_id": "4663190",
+      "code": "周三004",
+      "league": "英联杯",
+      "deadline": "2026-12-16 21:40",
+      "kickoff": "2026-12-17 03:30",
+      "home": "水晶宫",
+      "away": "桑德兰",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 1.9,
+          "draw": 3.1,
+          "away_win": 3.45
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 3.93,
+          "draw": 3.5,
+          "away_win": 1.67
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-15T17:08:23.899419+08:00",
+      "source_match_id": "2043492",
+      "analysis_match_id": "4663191",
+      "code": "周三005",
+      "league": "英联杯",
+      "deadline": "2026-12-16 21:40",
+      "kickoff": "2026-12-17 04:00",
+      "home": "利物浦",
+      "away": "伯恩茅斯",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 1.7,
+          "draw": 3.55,
+          "away_win": 3.72
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 3.1,
+          "draw": 3.55,
+          "away_win": 1.87
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-15T17:08:23.899500+08:00",
+      "source_match_id": "2043493",
+      "analysis_match_id": "4646641",
+      "code": "周三006",
+      "league": "意杯",
+      "deadline": "2026-12-16 21:40",
+      "kickoff": "2026-12-17 04:00",
+      "home": "那不勒斯",
+      "away": "佛罗伦萨",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 1.61,
+          "draw": 3.6,
+          "away_win": 4.15
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 2.9,
+          "draw": 3.4,
+          "away_win": 2.0
         }
       ]
     }
