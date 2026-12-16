@@ -51402,5 +51402,41 @@
       "is_global": false,
       "probability_source": "历史补录，不计入真实ROI"
     }
+  },
+  {
+    "key": "周三003|2026-12-17 00:00",
+    "locked_at": "2026-12-16T13:23:53.470768+08:00",
+    "status": "locked",
+    "code": "周三003",
+    "league": "洲际杯",
+    "kickoff": "2026-12-17 00:00",
+    "home": "巴黎圣曼",
+    "away": "马摩洛迪",
+    "china_1x2": null,
+    "avg_1x2": [
+      1.09,
+      9.78,
+      20.94
+    ],
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周三007|2026-12-17 04:00",
+    "locked_at": "2026-12-16T13:23:53.470768+08:00",
+    "status": "locked",
+    "code": "周三007",
+    "league": "荷兰杯",
+    "kickoff": "2026-12-17 04:00",
+    "home": "埃因霍温",
+    "away": "维迪斯",
+    "china_1x2": null,
+    "avg_1x2": [
+      1.05,
+      11.34,
+      21.74
+    ],
+    "fixture_id": null,
+    "forced": null
   }
 ]
