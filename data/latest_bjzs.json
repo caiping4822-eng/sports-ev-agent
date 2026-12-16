@@ -1,32 +1,4 @@
 {
-  "4555352": {
-    "source": "zgzcw_bjzs_public_average",
-    "source_url": "https://plzx.zgzcw.com/bjzs",
-    "opening": [
-      3.45,
-      3.65,
-      1.91
-    ],
-    "current": [
-      3.61,
-      3.65,
-      1.9
-    ]
-  },
-  "4555326": {
-    "source": "zgzcw_bjzs_public_average",
-    "source_url": "https://plzx.zgzcw.com/bjzs",
-    "opening": [
-      2.2,
-      3.25,
-      3.1
-    ],
-    "current": [
-      2.5,
-      3.24,
-      2.72
-    ]
-  },
   "4669725": {
     "source": "zgzcw_bjzs_public_average",
     "source_url": "https://plzx.zgzcw.com/bjzs",
@@ -36,9 +8,9 @@
       13.0
     ],
     "current": [
-      1.09,
-      9.78,
-      20.94
+      1.1,
+      9.63,
+      20.33
     ]
   },
   "4663190": {
@@ -50,9 +22,9 @@
       3.73
     ],
     "current": [
-      2.05,
-      3.39,
-      3.5
+      2.04,
+      3.47,
+      3.48
     ]
   },
   "4663191": {
@@ -64,9 +36,9 @@
       5.48
     ],
     "current": [
-      1.9,
-      3.78,
-      3.62
+      1.95,
+      3.8,
+      3.48
     ]
   },
   "4646641": {
@@ -79,8 +51,8 @@
     ],
     "current": [
       1.69,
-      4.02,
-      4.38
+      4.05,
+      4.39
     ]
   },
   "4665477": {
@@ -92,9 +64,37 @@
       26.0
     ],
     "current": [
-      1.05,
-      11.34,
-      21.74
+      1.04,
+      12.36,
+      22.78
+    ]
+  },
+  "4555352": {
+    "source": "zgzcw_bjzs_public_average",
+    "source_url": "https://plzx.zgzcw.com/bjzs",
+    "opening": [
+      3.45,
+      3.65,
+      1.91
+    ],
+    "current": [
+      3.55,
+      3.59,
+      1.91
+    ]
+  },
+  "4555326": {
+    "source": "zgzcw_bjzs_public_average",
+    "source_url": "https://plzx.zgzcw.com/bjzs",
+    "opening": [
+      2.2,
+      3.25,
+      3.1
+    ],
+    "current": [
+      3.01,
+      3.21,
+      2.28
     ]
   }
 }
