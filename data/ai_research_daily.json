@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "pipeline_version": 9,
-  "updated_at": "2026-12-17T00:57:30.113637+08:00",
+  "updated_at": "2026-12-18T01:26:38.047238+08:00",
   "events": [
     {
-      "code": "周三001",
-      "match": "大阪钢巴 vs 柏太阳神",
+      "code": "周五001",
+      "match": "悉尼FC vs 珀斯光荣",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -28,8 +28,8 @@
       }
     },
     {
-      "code": "周三002",
-      "match": "鹿岛鹿角 vs 町田泽维",
+      "code": "周五002",
+      "match": "尼斯 vs 图卢兹",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -52,8 +52,8 @@
       }
     },
     {
-      "code": "周三003",
-      "match": "巴黎圣曼 vs 马摩洛迪",
+      "code": "周五003",
+      "match": "纽伦堡 vs 奥斯纳布",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -76,8 +76,8 @@
       }
     },
     {
-      "code": "周三004",
-      "match": "水晶宫 vs 桑德兰",
+      "code": "周五004",
+      "match": "弗洛西诺 vs 拉齐奥",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -100,8 +100,8 @@
       }
     },
     {
-      "code": "周三005",
-      "match": "利物浦 vs 伯恩茅斯",
+      "code": "周五005",
+      "match": "格拉夫 vs 赫拉克勒",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -124,8 +124,8 @@
       }
     },
     {
-      "code": "周三006",
-      "match": "那不勒斯 vs 佛罗伦萨",
+      "code": "周五006",
+      "match": "拜仁 vs 不来梅",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
@@ -148,8 +148,32 @@
       }
     },
     {
-      "code": "周三007",
-      "match": "埃因霍温 vs 维迪斯",
+      "code": "周五007",
+      "match": "西布罗姆 vs 谢菲联",
+      "status": "球队别名未确认，AI搜索跳过",
+      "sources": [],
+      "valid": false,
+      "deepseek": {
+        "success": false,
+        "provider": "DeepSeek",
+        "model": "deepseek-chat",
+        "error": "球队别名未确认，未调用"
+      },
+      "research": {
+        "summary": "不进入AI模型",
+        "competition_context": [],
+        "motivation_evidence": [],
+        "form_schedule": [],
+        "confirmed": [],
+        "uncertain": [],
+        "risks": [
+          "球队映射不足"
+        ]
+      }
+    },
+    {
+      "code": "周五008",
+      "match": "温哥华 vs 新英格兰",
       "status": "球队别名未确认，AI搜索跳过",
       "sources": [],
       "valid": false,
