@@ -33981,5 +33981,201 @@
       }
     ],
     "source": "zgzcw_public_low_frequency"
+  },
+  {
+    "captured_at": "2026-12-19T23:16:22.041668+08:00",
+    "items": [
+      {
+        "code": "周日001",
+        "kickoff": "2026-12-20 16:00",
+        "china": [
+          2.14,
+          3.7,
+          2.49
+        ],
+        "average": null
+      },
+      {
+        "code": "周日002",
+        "kickoff": "2026-12-20 19:15",
+        "china": [
+          1.34,
+          4.65,
+          5.6
+        ],
+        "average": null
+      },
+      {
+        "code": "周日003",
+        "kickoff": "2026-12-20 19:30",
+        "china": [
+          2.01,
+          3.2,
+          3.05
+        ],
+        "average": null
+      },
+      {
+        "code": "周日004",
+        "kickoff": "2026-12-20 21:00",
+        "china": [
+          1.4,
+          4.15,
+          5.45
+        ],
+        "average": null
+      },
+      {
+        "code": "周日005",
+        "kickoff": "2026-12-20 21:45",
+        "china": [
+          1.25,
+          4.85,
+          7.5
+        ],
+        "average": null
+      },
+      {
+        "code": "周日006",
+        "kickoff": "2026-12-20 22:00",
+        "china": [
+          2.23,
+          3.0,
+          2.8
+        ],
+        "average": null
+      },
+      {
+        "code": "周日007",
+        "kickoff": "2026-12-20 22:00",
+        "china": [
+          1.88,
+          3.12,
+          3.48
+        ],
+        "average": null
+      },
+      {
+        "code": "周日008",
+        "kickoff": "2026-12-20 22:00",
+        "china": [
+          1.99,
+          3.25,
+          3.05
+        ],
+        "average": null
+      },
+      {
+        "code": "周日009",
+        "kickoff": "2026-12-20 22:00",
+        "china": [
+          1.84,
+          3.1,
+          3.66
+        ],
+        "average": null
+      },
+      {
+        "code": "周日010",
+        "kickoff": "2026-12-20 22:30",
+        "china": [
+          1.77,
+          3.68,
+          3.3
+        ],
+        "average": null
+      },
+      {
+        "code": "周日011",
+        "kickoff": "2026-12-20 23:15",
+        "china": [
+          3.65,
+          3.3,
+          1.78
+        ],
+        "average": null
+      },
+      {
+        "code": "周日012",
+        "kickoff": "2026-12-21 00:30",
+        "china": [
+          1.24,
+          5.0,
+          7.5
+        ],
+        "average": null
+      },
+      {
+        "code": "周日013",
+        "kickoff": "2026-12-21 00:30",
+        "china": [
+          3.75,
+          3.8,
+          1.64
+        ],
+        "average": null
+      },
+      {
+        "code": "周日014",
+        "kickoff": "2026-12-21 02:30",
+        "china": [
+          1.97,
+          3.48,
+          2.9
+        ],
+        "average": null
+      },
+      {
+        "code": "周日015",
+        "kickoff": "2026-12-21 03:45",
+        "china": [
+          2.33,
+          3.48,
+          2.37
+        ],
+        "average": null
+      },
+      {
+        "code": "周一001",
+        "kickoff": "2026-12-21 16:00",
+        "china": [
+          1.6,
+          3.78,
+          4.0
+        ],
+        "average": null
+      },
+      {
+        "code": "周一003",
+        "kickoff": "2026-12-22 04:00",
+        "china": [
+          1.84,
+          3.6,
+          3.15
+        ],
+        "average": null
+      },
+      {
+        "code": "周一004",
+        "kickoff": "2026-12-22 04:00",
+        "china": [
+          1.87,
+          3.3,
+          3.32
+        ],
+        "average": null
+      },
+      {
+        "code": "周一005",
+        "kickoff": "2026-12-22 04:45",
+        "china": [
+          7.3,
+          4.4,
+          1.29
+        ],
+        "average": null
+      }
+    ],
+    "source": "zgzcw_public_low_frequency"
   }
 ]
