@@ -1,8 +1,144 @@
 {
-  "updated_at": "2026-12-20 19:44",
-  "events": [],
-  "errors": [
-    "竞彩页读取失败：TimeoutError",
-    "总进球读取失败：HTTPError"
-  ]
+  "updated_at": "2026-12-21 00:31",
+  "events": [
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-21T00:31:15.489012+08:00",
+      "source_match_id": "2043595",
+      "analysis_match_id": "4590378",
+      "code": "周一001",
+      "league": "澳超",
+      "deadline": "2026-12-21 15:40",
+      "kickoff": "2026-12-21 16:00",
+      "home": "麦克阿瑟",
+      "away": "中央海岸",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 1.6,
+          "draw": 3.78,
+          "away_win": 4.0
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 2.81,
+          "draw": 3.5,
+          "away_win": 2.01
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-21T00:31:15.489225+08:00",
+      "source_match_id": "2043596",
+      "analysis_match_id": "4578282",
+      "code": "周一002",
+      "league": "葡超",
+      "deadline": "2026-12-21 21:40",
+      "kickoff": "2026-12-22 02:45",
+      "home": "里奥阿维",
+      "away": "本菲卡",
+      "markets": [
+        {
+          "market": "handicap_1x2",
+          "line": "+2",
+          "home_win": 2.8,
+          "draw": 4.24,
+          "away_win": 1.83
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-21T00:31:15.489338+08:00",
+      "source_match_id": "2043597",
+      "analysis_match_id": "4558673",
+      "code": "周一003",
+      "league": "英超",
+      "deadline": "2026-12-21 21:40",
+      "kickoff": "2026-12-22 04:00",
+      "home": "切尔西",
+      "away": "维拉",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 1.84,
+          "draw": 3.6,
+          "away_win": 3.15
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 3.35,
+          "draw": 3.85,
+          "away_win": 1.72
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-21T00:31:15.489444+08:00",
+      "source_match_id": "2043598",
+      "analysis_match_id": "4565674",
+      "code": "周一004",
+      "league": "西甲",
+      "deadline": "2026-12-21 21:40",
+      "kickoff": "2026-12-22 04:00",
+      "home": "毕尔巴鄂",
+      "away": "贝蒂斯",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 1.87,
+          "draw": 3.3,
+          "away_win": 3.32
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 3.65,
+          "draw": 3.61,
+          "away_win": 1.7
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-21T00:31:15.489565+08:00",
+      "source_match_id": "2043599",
+      "analysis_match_id": "4578280",
+      "code": "周一005",
+      "league": "葡超",
+      "deadline": "2026-12-21 21:40",
+      "kickoff": "2026-12-22 04:45",
+      "home": "法马利康",
+      "away": "波尔图",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 7.3,
+          "draw": 4.4,
+          "away_win": 1.29
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "+1",
+          "home_win": 2.8,
+          "draw": 3.45,
+          "away_win": 2.03
+        }
+      ]
+    }
+  ],
+  "errors": []
 }
