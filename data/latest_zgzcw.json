@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22 15:14",
+  "updated_at": "2026-12-22 21:37",
   "events": [
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-22T15:14:13.881325+08:00",
+      "captured_at": "2026-12-22T21:37:34.406685+08:00",
       "source_match_id": "2043645",
       "analysis_match_id": "4578278",
       "code": "周二001",
@@ -17,23 +17,23 @@
         {
           "market": "1X2",
           "line": "0",
-          "home_win": 1.28,
-          "draw": 4.45,
-          "away_win": 7.5
+          "home_win": 1.32,
+          "draw": 4.1,
+          "away_win": 7.25
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 2.06,
-          "draw": 3.17,
-          "away_win": 2.95
+          "home_win": 2.26,
+          "draw": 3.0,
+          "away_win": 2.75
         }
       ]
     },
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-22T15:14:13.881495+08:00",
+      "captured_at": "2026-12-22T21:37:34.406910+08:00",
       "source_match_id": "2043646",
       "analysis_match_id": "4654851",
       "code": "周二002",
@@ -47,14 +47,14 @@
           "market": "1X2",
           "line": "0",
           "home_win": 1.68,
-          "draw": 3.6,
-          "away_win": 3.75
+          "draw": 3.4,
+          "away_win": 4.0
         },
         {
           "market": "handicap_1x2",
           "line": "-1",
-          "home_win": 3.02,
-          "draw": 3.55,
+          "home_win": 3.1,
+          "draw": 3.44,
           "away_win": 1.9
         }
       ]
@@ -62,7 +62,7 @@
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-22T15:14:13.881584+08:00",
+      "captured_at": "2026-12-22T21:37:34.407010+08:00",
       "source_match_id": "2043647",
       "analysis_match_id": "4578284",
       "code": "周二003",
@@ -75,9 +75,9 @@
         {
           "market": "handicap_1x2",
           "line": "-2",
-          "home_win": 2.14,
-          "draw": 3.67,
-          "away_win": 2.5
+          "home_win": 2.13,
+          "draw": 3.5,
+          "away_win": 2.6
         }
       ]
     }
