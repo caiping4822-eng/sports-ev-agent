@@ -52934,5 +52934,101 @@
       "is_global": false,
       "probability_source": "历史补录，不计入真实ROI"
     }
+  },
+  {
+    "key": "周二001|2026-12-23 02:45",
+    "locked_at": "2026-12-22T15:14:18.143735+08:00",
+    "status": "locked",
+    "code": "周二001",
+    "league": "葡超",
+    "kickoff": "2026-12-23 02:45",
+    "home": "布拉加",
+    "away": "维塞乌",
+    "china_1x2": [
+      1.28,
+      4.45,
+      7.5
+    ],
+    "avg_1x2": [
+      1.4,
+      4.64,
+      7.07
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "平",
+      "odds": 4.45,
+      "probability": 0.18118376870980593,
+      "market_probability": 0.20118376870980592,
+      "base_probability": 0.18118376870980593,
+      "ev": -0.19373222924136357,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.1376996642194525,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周二002|2026-12-23 04:00",
+    "locked_at": "2026-12-22T15:14:18.143735+08:00",
+    "status": "locked",
+    "code": "周二002",
+    "league": "意超杯",
+    "kickoff": "2026-12-23 04:00",
+    "home": "国际米兰",
+    "away": "拉齐奥",
+    "china_1x2": [
+      1.68,
+      3.6,
+      3.75
+    ],
+    "avg_1x2": [
+      1.77,
+      3.96,
+      4.11
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "平",
+      "odds": 3.6,
+      "probability": 0.21805036077160952,
+      "market_probability": 0.23805036077160951,
+      "base_probability": 0.21805036077160952,
+      "ev": -0.21501870122220568,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.16571827418642324,
+      "is_global": true
+    }
+  },
+  {
+    "key": "周二003|2026-12-23 04:45",
+    "locked_at": "2026-12-22T15:14:18.143735+08:00",
+    "status": "locked",
+    "code": "周二003",
+    "league": "葡超",
+    "kickoff": "2026-12-23 04:45",
+    "home": "里斯本",
+    "away": "埃斯托里",
+    "china_1x2": null,
+    "avg_1x2": [
+      1.17,
+      7.44,
+      12.63
+    ],
+    "fixture_id": null,
+    "forced": null
   }
 ]
