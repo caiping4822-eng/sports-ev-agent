@@ -53030,5 +53030,113 @@
     ],
     "fixture_id": null,
     "forced": null
+  },
+  {
+    "key": "周六002|2026-12-26 20:30",
+    "locked_at": "2026-12-24T14:57:30.623190+08:00",
+    "status": "locked",
+    "code": "周六002",
+    "league": "英超",
+    "kickoff": "2026-12-26 20:30",
+    "home": "维拉",
+    "away": "利兹联",
+    "china_1x2": [
+      2.03,
+      3.2,
+      3.0
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周六005|2026-12-26 23:00",
+    "locked_at": "2026-12-24T14:57:30.623190+08:00",
+    "status": "locked",
+    "code": "周六005",
+    "league": "英超",
+    "kickoff": "2026-12-26 23:00",
+    "home": "埃弗顿",
+    "away": "桑德兰",
+    "china_1x2": [
+      1.61,
+      3.3,
+      4.65
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周六006|2026-12-26 23:00",
+    "locked_at": "2026-12-24T14:57:30.623190+08:00",
+    "status": "locked",
+    "code": "周六006",
+    "league": "英超",
+    "kickoff": "2026-12-26 23:00",
+    "home": "热刺",
+    "away": "伯恩茅斯",
+    "china_1x2": [
+      2.05,
+      3.25,
+      2.92
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周六007|2026-12-26 23:00",
+    "locked_at": "2026-12-24T14:57:30.623190+08:00",
+    "status": "locked",
+    "code": "周六007",
+    "league": "英超",
+    "kickoff": "2026-12-26 23:00",
+    "home": "伊维奇",
+    "away": "布伦特",
+    "china_1x2": [
+      4.3,
+      3.85,
+      1.55
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周六016|2026-12-27 01:30",
+    "locked_at": "2026-12-24T14:57:30.623190+08:00",
+    "status": "locked",
+    "code": "周六016",
+    "league": "英超",
+    "kickoff": "2026-12-27 01:30",
+    "home": "赫尔城",
+    "away": "利物浦",
+    "china_1x2": [
+      5.9,
+      4.5,
+      1.34
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周六017|2026-12-27 04:00",
+    "locked_at": "2026-12-24T14:57:30.623190+08:00",
+    "status": "locked",
+    "code": "周六017",
+    "league": "英超",
+    "kickoff": "2026-12-27 04:00",
+    "home": "纽卡斯尔",
+    "away": "曼城",
+    "china_1x2": [
+      3.7,
+      3.8,
+      1.65
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
   }
 ]
