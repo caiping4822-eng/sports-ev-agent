@@ -53381,5 +53381,463 @@
       "is_global": false,
       "probability_source": "历史补录，不计入真实ROI"
     }
+  },
+  {
+    "key": "周六003|2026-12-26 20:30",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周六003",
+    "league": "英冠",
+    "kickoff": "2026-12-26 20:30",
+    "home": "谢菲联",
+    "away": "米堡",
+    "china_1x2": [
+      3.2,
+      3.28,
+      1.92
+    ],
+    "avg_1x2": [
+      3.2,
+      3.41,
+      2.13
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "客胜",
+      "odds": 1.92,
+      "probability": 0.41663194791787544,
+      "market_probability": 0.43663194791787546,
+      "base_probability": 0.41663194791787544,
+      "ev": -0.20006665999767914,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.31664028041758535,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六004|2026-12-26 20:30",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周六004",
+    "league": "英冠",
+    "kickoff": "2026-12-26 20:30",
+    "home": "博尔顿",
+    "away": "伯恩利",
+    "china_1x2": [
+      2.25,
+      3.3,
+      2.55
+    ],
+    "avg_1x2": [
+      2.29,
+      3.62,
+      2.78
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "主胜",
+      "odds": 2.25,
+      "probability": 0.38711014741338856,
+      "market_probability": 0.4071101474133886,
+      "base_probability": 0.38711014741338856,
+      "ev": -0.12900216831987577,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.29420371203417534,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六008|2026-12-26 23:00",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周六008",
+    "league": "英冠",
+    "kickoff": "2026-12-26 23:00",
+    "home": "普雷斯顿",
+    "away": "德比郡",
+    "china_1x2": [
+      2.34,
+      2.95,
+      2.68
+    ],
+    "avg_1x2": [
+      2.54,
+      3.23,
+      2.7
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "主胜",
+      "odds": 2.34,
+      "probability": 0.34668740960005373,
+      "market_probability": 0.36668740960005375,
+      "base_probability": 0.34668740960005373,
+      "ev": -0.1887514615358743,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.2634824312960408,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六009|2026-12-26 23:00",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周六009",
+    "league": "英冠",
+    "kickoff": "2026-12-26 23:00",
+    "home": "斯托克城",
+    "away": "雷克瑟姆",
+    "china_1x2": [
+      1.94,
+      2.9,
+      3.6
+    ],
+    "avg_1x2": [
+      2.22,
+      3.02,
+      3.42
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "主胜",
+      "odds": 1.94,
+      "probability": 0.3994240046781345,
+      "market_probability": 0.4194240046781345,
+      "base_probability": 0.3994240046781345,
+      "ev": -0.22511743092441916,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.3035622435553822,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六010|2026-12-26 23:00",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周六010",
+    "league": "英冠",
+    "kickoff": "2026-12-26 23:00",
+    "home": "西汉姆联",
+    "away": "诺维奇",
+    "china_1x2": [
+      1.62,
+      3.55,
+      4.15
+    ],
+    "avg_1x2": [
+      1.71,
+      3.94,
+      4.3
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "平",
+      "odds": 3.55,
+      "probability": 0.21694590170273648,
+      "market_probability": 0.23694590170273647,
+      "base_probability": 0.21694590170273648,
+      "ev": -0.2298420489552856,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.16487888529407974,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六011|2026-12-26 23:00",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周六011",
+    "league": "英冠",
+    "kickoff": "2026-12-26 23:00",
+    "home": "狼队",
+    "away": "斯旺西",
+    "china_1x2": [
+      1.4,
+      4.05,
+      5.6
+    ],
+    "avg_1x2": [
+      1.54,
+      4.23,
+      5.36
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "平",
+      "odds": 4.05,
+      "probability": 0.20046184170463713,
+      "market_probability": 0.22046184170463712,
+      "base_probability": 0.20046184170463713,
+      "ev": -0.1881295410962197,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.1523509996955242,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六012|2026-12-26 23:00",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周六012",
+    "league": "英冠",
+    "kickoff": "2026-12-26 23:00",
+    "home": "卡迪夫城",
+    "away": "米尔沃尔",
+    "china_1x2": [
+      1.83,
+      3.7,
+      3.1
+    ],
+    "avg_1x2": [
+      2.02,
+      3.86,
+      3.13
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "主胜",
+      "odds": 1.83,
+      "probability": 0.44110924523693207,
+      "market_probability": 0.4611092452369321,
+      "base_probability": 0.44110924523693207,
+      "ev": -0.19277008121641426,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.33524302638006837,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六013|2026-12-26 23:00",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周六013",
+    "league": "英冠",
+    "kickoff": "2026-12-26 23:00",
+    "home": "布莱克本",
+    "away": "伯明翰",
+    "china_1x2": [
+      3.25,
+      3.27,
+      1.9
+    ],
+    "avg_1x2": [
+      3.33,
+      3.44,
+      2.08
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "客胜",
+      "odds": 1.9,
+      "probability": 0.4285761724256758,
+      "market_probability": 0.4485761724256758,
+      "base_probability": 0.4285761724256758,
+      "ev": -0.18570527239121604,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.3257178910435136,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周六014|2026-12-26 23:00",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周六014",
+    "league": "英冠",
+    "kickoff": "2026-12-26 23:00",
+    "home": "林肯城",
+    "away": "西布罗姆",
+    "china_1x2": [
+      3.65,
+      2.97,
+      1.89
+    ],
+    "avg_1x2": [
+      3.87,
+      3.28,
+      1.96
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "客胜",
+      "odds": 1.89,
+      "probability": 0.45528044451766536,
+      "market_probability": 0.4752804445176654,
+      "base_probability": 0.45528044451766536,
+      "ev": -0.13951995986161247,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.3460131378334257,
+      "is_global": true
+    }
+  },
+  {
+    "key": "周六015|2026-12-26 23:00",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周六015",
+    "league": "英冠",
+    "kickoff": "2026-12-26 23:00",
+    "home": "查尔顿",
+    "away": "南安普敦",
+    "china_1x2": [
+      3.7,
+      3.56,
+      1.7
+    ],
+    "avg_1x2": [
+      3.69,
+      3.72,
+      1.88
+    ],
+    "fixture_id": null,
+    "forced": {
+      "selection": "主胜",
+      "odds": 3.7,
+      "probability": 0.2328635890315863,
+      "market_probability": 0.2528635890315863,
+      "base_probability": 0.2328635890315863,
+      "ev": -0.1384047205831307,
+      "stake_units": 1,
+      "type": "per_match",
+      "probability_source": "百家平均去水＋确认事实小幅调整＋来源风险惩罚",
+      "home_adverse_facts": 0,
+      "away_adverse_facts": 0,
+      "direction_adjustment": 0.0,
+      "risk_penalty": 0.0,
+      "data_confidence": 40,
+      "global_composite_score": 0.1769763276640056,
+      "is_global": false
+    }
+  },
+  {
+    "key": "周一001|2026-12-28 16:00",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周一001",
+    "league": "澳超",
+    "kickoff": "2026-12-28 16:00",
+    "home": "悉尼FC",
+    "away": "麦克阿瑟",
+    "china_1x2": [
+      1.63,
+      3.55,
+      4.1
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周一002|2026-12-29 02:00",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周一002",
+    "league": "葡超",
+    "kickoff": "2026-12-29 02:00",
+    "home": "马里迪莫",
+    "away": "布拉加",
+    "china_1x2": [
+      5.2,
+      3.75,
+      1.47
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周一003|2026-12-29 02:45",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周一003",
+    "league": "葡超",
+    "kickoff": "2026-12-29 02:45",
+    "home": "吉维森特",
+    "away": "阿罗卡",
+    "china_1x2": [
+      1.87,
+      3.1,
+      3.55
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
+  },
+  {
+    "key": "周一004|2026-12-29 04:45",
+    "locked_at": "2026-12-26T14:55:05.512441+08:00",
+    "status": "locked",
+    "code": "周一004",
+    "league": "葡超",
+    "kickoff": "2026-12-29 04:45",
+    "home": "波尔图",
+    "away": "葡国民",
+    "china_1x2": null,
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
   }
 ]
