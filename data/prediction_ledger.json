@@ -53866,5 +53866,23 @@
     "avg_1x2": null,
     "fixture_id": null,
     "forced": null
+  },
+  {
+    "key": "周二001|2026-12-29 16:45",
+    "locked_at": "2026-12-28T15:38:48.151087+08:00",
+    "status": "locked",
+    "code": "周二001",
+    "league": "澳超",
+    "kickoff": "2026-12-29 16:45",
+    "home": "墨胜利",
+    "away": "惠灵顿",
+    "china_1x2": [
+      2.01,
+      3.3,
+      2.95
+    ],
+    "avg_1x2": null,
+    "fixture_id": null,
+    "forced": null
   }
 ]
