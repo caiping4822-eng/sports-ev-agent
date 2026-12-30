@@ -34735,5 +34735,25 @@
       }
     ],
     "source": "zgzcw_public_low_frequency"
+  },
+  {
+    "captured_at": "2026-12-31T04:41:15.536667+08:00",
+    "items": [
+      {
+        "code": "周四001",
+        "kickoff": "2026-12-31 16:00",
+        "china": [
+          4.3,
+          3.7,
+          1.57
+        ],
+        "average": [
+          4.53,
+          3.98,
+          1.65
+        ]
+      }
+    ],
+    "source": "zgzcw_public_low_frequency"
   }
 ]
