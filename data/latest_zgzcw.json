@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30 21:46",
+  "updated_at": "2026-12-31 15:36",
   "events": [
     {
       "source": "zgzcw_public_page",
       "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
-      "captured_at": "2026-12-30T21:46:39.436872+08:00",
+      "captured_at": "2026-12-31T15:36:34.257517+08:00",
       "source_match_id": "2043779",
       "analysis_match_id": "4590416",
       "code": "周四001",
@@ -18,15 +18,276 @@
           "market": "1X2",
           "line": "0",
           "home_win": 4.3,
-          "draw": 3.7,
-          "away_win": 1.57
+          "draw": 3.65,
+          "away_win": 1.58
         },
         {
           "market": "handicap_1x2",
           "line": "+1",
           "home_win": 2.02,
-          "draw": 3.42,
-          "away_win": 2.85
+          "draw": 3.6,
+          "away_win": 2.73
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-31T15:36:34.257743+08:00",
+      "source_match_id": "2043826",
+      "analysis_match_id": "4590417",
+      "code": "周五001",
+      "league": "澳超",
+      "deadline": "2027-01-01 15:40",
+      "kickoff": "2027-01-01 16:00",
+      "home": "西悉尼",
+      "away": "麦克阿瑟",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 1.47,
+          "draw": 4.27,
+          "away_win": 4.45
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 2.4,
+          "draw": 3.55,
+          "away_win": 2.27
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-31T15:36:34.257874+08:00",
+      "source_match_id": "2043827",
+      "analysis_match_id": "4563797",
+      "code": "周五002",
+      "league": "英冠",
+      "deadline": "2027-01-01 20:10",
+      "kickoff": "2027-01-01 20:30",
+      "home": "米尔沃尔",
+      "away": "狼队",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 3.15,
+          "draw": 3.2,
+          "away_win": 1.97
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "+1",
+          "home_win": 1.63,
+          "draw": 3.72,
+          "away_win": 3.9
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-31T15:36:34.257982+08:00",
+      "source_match_id": "2043828",
+      "analysis_match_id": "4563792",
+      "code": "周五003",
+      "league": "英冠",
+      "deadline": "2027-01-01 21:40",
+      "kickoff": "2027-01-01 23:00",
+      "home": "伯明翰",
+      "away": "朴茨茅斯",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 1.62,
+          "draw": 3.36,
+          "away_win": 4.45
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 3.0,
+          "draw": 3.32,
+          "away_win": 1.98
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-31T15:36:34.258087+08:00",
+      "source_match_id": "2043829",
+      "analysis_match_id": "4563799",
+      "code": "周五004",
+      "league": "英冠",
+      "deadline": "2027-01-01 21:40",
+      "kickoff": "2027-01-01 23:00",
+      "home": "沃特福德",
+      "away": "女王巡游",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 2.75,
+          "draw": 3.2,
+          "away_win": 2.16
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "+1",
+          "home_win": 1.5,
+          "draw": 4.0,
+          "away_win": 4.5
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-31T15:36:34.258190+08:00",
+      "source_match_id": "2043830",
+      "analysis_match_id": "4563800",
+      "code": "周五005",
+      "league": "英冠",
+      "deadline": "2027-01-01 21:40",
+      "kickoff": "2027-01-01 23:00",
+      "home": "西布罗姆",
+      "away": "斯托克城",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 1.96,
+          "draw": 3.0,
+          "away_win": 3.38
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 4.1,
+          "draw": 3.55,
+          "away_win": 1.63
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-31T15:36:34.258291+08:00",
+      "source_match_id": "2043831",
+      "analysis_match_id": "4563803",
+      "code": "周五006",
+      "league": "英冠",
+      "deadline": "2027-01-01 21:40",
+      "kickoff": "2027-01-01 23:00",
+      "home": "雷克瑟姆",
+      "away": "博尔顿",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 1.73,
+          "draw": 3.35,
+          "away_win": 3.8
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 3.3,
+          "draw": 3.45,
+          "away_win": 1.83
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-31T15:36:34.258391+08:00",
+      "source_match_id": "2043832",
+      "analysis_match_id": "4563795",
+      "code": "周五007",
+      "league": "英冠",
+      "deadline": "2027-01-01 21:40",
+      "kickoff": "2027-01-01 23:00",
+      "home": "德比郡",
+      "away": "布莱克本",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 2.1,
+          "draw": 3.06,
+          "away_win": 2.97
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 4.45,
+          "draw": 3.72,
+          "away_win": 1.55
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-31T15:36:34.258490+08:00",
+      "source_match_id": "2043833",
+      "analysis_match_id": "4563794",
+      "code": "周五008",
+      "league": "英冠",
+      "deadline": "2027-01-01 21:40",
+      "kickoff": "2027-01-02 01:30",
+      "home": "伯恩利",
+      "away": "谢菲联",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 2.8,
+          "draw": 3.15,
+          "away_win": 2.15
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "+1",
+          "home_win": 1.52,
+          "draw": 3.9,
+          "away_win": 4.45
+        }
+      ]
+    },
+    {
+      "source": "zgzcw_public_page",
+      "source_url": "https://cp.zgzcw.com/lottery/jchtplayvsForJsp.action?lotteryId=47&type=jcmini",
+      "captured_at": "2026-12-31T15:36:34.258590+08:00",
+      "source_match_id": "2043834",
+      "analysis_match_id": "4558763",
+      "code": "周五009",
+      "league": "英超",
+      "deadline": "2027-01-01 21:40",
+      "kickoff": "2027-01-02 04:00",
+      "home": "利兹联",
+      "away": "埃弗顿",
+      "markets": [
+        {
+          "market": "1X2",
+          "line": "0",
+          "home_win": 1.68,
+          "draw": 3.25,
+          "away_win": 4.25
+        },
+        {
+          "market": "handicap_1x2",
+          "line": "-1",
+          "home_win": 3.35,
+          "draw": 3.25,
+          "away_win": 1.88
         }
       ]
     }
