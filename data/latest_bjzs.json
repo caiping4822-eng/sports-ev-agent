@@ -1,32 +1,4 @@
 {
-  "4590417": {
-    "source": "zgzcw_bjzs_public_average",
-    "source_url": "https://plzx.zgzcw.com/bjzs",
-    "opening": [
-      1.62,
-      4.1,
-      4.3
-    ],
-    "current": [
-      1.65,
-      4.2,
-      4.37
-    ]
-  },
-  "4563797": {
-    "source": "zgzcw_bjzs_public_average",
-    "source_url": "https://plzx.zgzcw.com/bjzs",
-    "opening": [
-      3.8,
-      3.75,
-      1.89
-    ],
-    "current": [
-      3.38,
-      3.44,
-      2.06
-    ]
-  },
   "4563792": {
     "source": "zgzcw_bjzs_public_average",
     "source_url": "https://plzx.zgzcw.com/bjzs",
@@ -36,9 +8,9 @@
       4.4
     ],
     "current": [
-      1.74,
-      3.6,
-      4.55
+      1.65,
+      3.84,
+      4.97
     ]
   },
   "4563799": {
@@ -50,9 +22,9 @@
       2.03
     ],
     "current": [
-      2.8,
-      3.44,
-      2.36
+      3.06,
+      3.46,
+      2.2
     ]
   },
   "4563800": {
@@ -64,9 +36,9 @@
       4.0
     ],
     "current": [
-      2.2,
-      3.24,
-      3.24
+      2.15,
+      3.26,
+      3.35
     ]
   },
   "4563803": {
@@ -78,9 +50,9 @@
       4.3
     ],
     "current": [
-      1.93,
-      3.43,
-      3.83
+      2.12,
+      3.28,
+      3.41
     ]
   },
   "4563795": {
@@ -93,8 +65,8 @@
     ],
     "current": [
       2.32,
-      3.35,
-      2.91
+      3.28,
+      2.98
     ]
   },
   "4563794": {
@@ -106,9 +78,9 @@
       2.65
     ],
     "current": [
-      3.11,
-      3.31,
-      2.22
+      2.93,
+      3.33,
+      2.32
     ]
   },
   "4558763": {
@@ -120,9 +92,37 @@
       4.84
     ],
     "current": [
-      1.82,
-      3.45,
-      4.57
+      1.83,
+      3.47,
+      4.51
+    ]
+  },
+  "4590417": {
+    "source": "zgzcw_bjzs_public_average",
+    "source_url": "https://plzx.zgzcw.com/bjzs",
+    "opening": [
+      1.62,
+      4.1,
+      4.3
+    ],
+    "current": [
+      1.65,
+      4.15,
+      4.34
+    ]
+  },
+  "4563797": {
+    "source": "zgzcw_bjzs_public_average",
+    "source_url": "https://plzx.zgzcw.com/bjzs",
+    "opening": [
+      3.8,
+      3.75,
+      1.89
+    ],
+    "current": [
+      3.34,
+      3.38,
+      2.11
     ]
   }
 }
